@@ -31,16 +31,16 @@ The project focuses on identifying sales trends, understanding product performan
 Sales-Data-Analysis-Using-Python/
 │
 ├── data/
-│   └── sales_data.csv
+│ └── sales_data.csv
 │
 ├── notebooks/
-│   └── Sales_Data_Analysis.ipynb
+│ └── Sales_Data_Analysis.ipynb
 │
 ├── src/
-│   └── sales_analysis.py
+│ └── sales_analysis.py
 │
 ├── reports/
-│   └── Sales_Data_Analysis_Report.pdf
+│ └── Sales_Data_Analysis_Report.pdf
 │
 ├── requirements.txt
 └── README.md
@@ -85,6 +85,14 @@ Open:
 
 "notebooks/Sales_Data_Analysis.ipynb"
 
+Step 5: Run Python Analysis Script
+
+Run the following command to perform data cleaning, sales analysis, and generate charts:
+
+python src/sales_analysis.py
+
+The generated cleaned dataset and charts will be saved in the "outputs/" folder.
+
 💡 Expected Business Benefits
 
 - Better understanding of sales performance.
@@ -119,16 +127,21 @@ https://github.com/taranathakre2-spec/Sales-Data-Analysis-Using-Python
 ## 📸 Project Screenshots
 
 ### Dataset Preview
+
 ![Dataset](screenshots/dataset.png)
 
 ### Data Cleaning
+
 ![Data Cleaning](screenshots/data_cleaning.png)
 
 ### Sales Analysis
+
 ![Sales Analysis](screenshots/sales_analysis.png)
 
 ### Data Visualization
+
 ![Visualization](screenshots/visualization.png)
 
 ### Final Results
+
 ![Final Results](screenshots/final_results.png)
