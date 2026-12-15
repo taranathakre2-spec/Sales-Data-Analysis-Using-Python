@@ -111,3 +111,24 @@ https://github.com/taranathakre2-spec/Sales-Data-Analysis-Using-Python
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
+
+## 📄 Project Report
+
+[View Project Report (PDF)](reports/Sales_Data_Analysis_Report.pdf)
+
+## 📸 Project Screenshots
+
+### Dataset Preview
+![Dataset](screenshots/dataset.png)
+
+### Data Cleaning
+![Data Cleaning](screenshots/data_cleaning.png)
+
+### Sales Analysis
+![Sales Analysis](screenshots/sales_analysis.png)
+
+### Data Visualization
+![Visualization](screenshots/visualization.png)
+
+### Final Results
+![Final Results](screenshots/final_results.png)
