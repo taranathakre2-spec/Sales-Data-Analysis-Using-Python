@@ -1,74 +1,113 @@
-# Sales Data Analysis Using Python
+📊 Sales Data Analysis Using Python
 
-A beginner-friendly data analytics internship project prepared as a sample submission for **AITECHGEN Technology**.
+📌 Project Overview
 
-## Objective
-Analyze retail-style sales records to understand revenue, order volume, product performance, category contribution, monthly trends, regional performance, payment preferences, and high-value customers.
+Sales Data Analysis Using Python is a beginner-friendly data analytics project developed to analyze sales data and generate meaningful business insights.
 
-## Tools
-Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, CSV/Excel.
+The project focuses on identifying sales trends, understanding product performance, analyzing revenue, and visualizing business performance using Python libraries.
 
-## Project structure
-```text
-Sales_Data_Analysis_Python/
+🎯 Project Objectives
+
+- Analyze overall sales performance.
+- Identify top-performing products.
+- Understand sales and revenue trends.
+- Explore customer purchasing behavior.
+- Perform data cleaning and preprocessing.
+- Create meaningful data visualizations.
+- Generate insights to support business decisions.
+
+🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+- Excel
+
+📁 Project Structure
+
+Sales-Data-Analysis-Using-Python/
+│
 ├── data/
-│   ├── sales_data.csv
-│   └── cleaned_sales_data.csv
-├── charts/
-│   ├── monthly_sales_line.png
-│   ├── top_10_products.png
-│   ├── category_sales_pie.png
-│   ├── region_sales.png
-│   ├── payment_method_distribution.png
-│   └── monthly_revenue_trend.png
+│   └── sales_data.csv
+│
 ├── notebooks/
 │   └── Sales_Data_Analysis.ipynb
-├── reports/
-│   ├── Sales_Data_Analysis_Report.pdf
-│   └── analysis_summary.csv
+│
 ├── src/
 │   └── sales_analysis.py
+│
+├── reports/
+│   └── Sales_Data_Analysis_Report.pdf
+│
 ├── requirements.txt
 └── README.md
-```
 
-## Dataset
-The included dataset is a **synthetic practice dataset** with 750 rows and 11 requested fields. It covers January–December 2025 and includes a small number of intentional data-quality issues (missing values, invalid date/price/quantity, and a duplicate) so the cleaning workflow can be demonstrated. It is not actual AITECHGEN or real customer data.
+🔍 Project Workflow
 
-## Setup
-1. Install Python 3.10 or newer.
-2. Open this folder in VS Code or a terminal.
-3. Create and activate a virtual environment (recommended).
-4. Install packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. Run the analysis:
-   ```bash
-   python src/sales_analysis.py
-   ```
-6. Or open `notebooks/Sales_Data_Analysis.ipynb`:
-   ```bash
-   jupyter notebook
-   ```
+1. Data Collection – Import sales dataset.
+2. Data Inspection – Check rows, columns, data types and missing values.
+3. Data Cleaning – Handle missing and duplicate values.
+4. Exploratory Data Analysis (EDA) – Explore sales patterns and trends.
+5. Data Visualization – Create charts and graphs using Matplotlib and Seaborn.
+6. Business Insights – Identify important sales patterns and performance indicators.
 
-## Cleaning logic
-- Parse dates using `pd.to_datetime(..., errors="coerce")`.
-- Convert numeric columns with `pd.to_numeric`.
-- Remove duplicate rows.
-- Remove rows missing essential date/product/category/quantity/price values.
-- Exclude non-positive quantity and unit price.
-- Fill missing customer name, region, and payment method with clear fallback labels.
-- Recalculate `Total Revenue = Quantity × Unit Price` to prevent incorrect source totals from affecting analysis.
+📈 Key Analysis Areas
 
-## Main KPIs
-- Total revenue: 120,646.62
-- Unique orders: 746
-- Units sold: 2,240
-- Average order value: 161.72
+- Total Sales Analysis
+- Product-wise Sales Analysis
+- Revenue Analysis
+- Monthly Sales Trends
+- Customer Analysis
+- Sales Performance Visualization
 
-## Charts
-Six charts are provided in the `charts/` folder. The notebook also recreates them.
+⚙️ Installation & Setup
 
-## Notes
-The figures are based on the supplied synthetic dataset. Replace `data/sales_data.csv` with an authorized internship dataset before submitting real business conclusions. Currency is represented as generic monetary units because no currency was specified.
+Step 1: Clone the repository
+
+git clone https://github.com/taranathakre2-spec/Sales-Data-Analysis-Using-Python.git
+
+Step 2: Open the project folder
+
+cd Sales-Data-Analysis-Using-Python
+
+Step 3: Install required libraries
+
+pip install -r requirements.txt
+
+Step 4: Run Jupyter Notebook
+
+jupyter notebook
+
+Open:
+
+"notebooks/Sales_Data_Analysis.ipynb"
+
+💡 Expected Business Benefits
+
+- Better understanding of sales performance.
+- Identification of high-performing products.
+- Improved understanding of sales trends.
+- Data-driven business decision-making.
+
+👩‍💻 Author
+
+Tarana Thakre
+
+Student – Computer Science Engineering (AI & ML)
+
+Project: Sales Data Analysis Using Python
+
+🎓 Internship Project
+
+Developed as part of the Data Analytics Internship at AITECHGEN Technology.
+
+🔗 GitHub Repository
+
+https://github.com/taranathakre2-spec/Sales-Data-Analysis-Using-Python
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
