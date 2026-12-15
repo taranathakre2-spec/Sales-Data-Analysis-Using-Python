@@ -1,0 +1,751 @@
+Order ID,Order Date,Customer ID,Customer Name,Product,Category,Quantity,Unit Price,Total Sales,Region,Payment Method
+ORD-00001,2025-02-02,CUST-0011,Riya Menon,Notebook Pack,Office Supplies,4,7.97,31.88,East,Debit Card
+ORD-00002,2025-11-10,CUST-0018,Meera Kapoor,Wireless Mouse,Electronics,1,17.03,17.03,Central,Credit Card
+ORD-00003,2025-07-12,CUST-0018,Vivaan Gupta,Office Chair,Furniture,5,154.78,773.9,South,Debit Card
+ORD-00004,2025-10-14,CUST-0004,Yash Chawla,Pen Set,Office Supplies,3,5.49,16.47,Central,UPI
+ORD-00005,2025-07-02,CUST-0020,Aarav Sharma,Study Desk,Furniture,2,231.82,463.64,South,UPI
+ORD-00006,2025-08-24,CUST-0021,Reyansh Jain,Desk Lamp,Furniture,3,27.43,82.29,East,Credit Card
+ORD-00007,2025-06-14,CUST-0023,Myra Joshi,Study Desk,Furniture,2,214.62,429.24,Central,Debit Card
+ORD-00008,2025-01-24,CUST-0021,Navya Iyer,USB-C Hub,Electronics,5,41.04,205.2,North,Net Banking
+ORD-00009,2025-03-02,CUST-0002,Neil Thomas,Study Desk,Furniture,4,205.38,821.52,Central,Net Banking
+ORD-00010,2025-12-21,CUST-0023,Yash Chawla,Desk Lamp,Furniture,3,29.46,88.38,North,Credit Card
+ORD-00011,2025-10-05,CUST-0013,Vivaan Gupta,Headphones,Electronics,1,49.13,49.13,South,Net Banking
+ORD-00012,2025-01-16,CUST-0004,,Bookshelf,Furniture,3,126.03,378.09,East,Credit Card
+ORD-00013,2025-12-03,CUST-0011,Yash Chawla,Study Desk,Furniture,4,233.7,934.8,North,UPI
+ORD-00014,2025-04-29,CUST-0010,Isha Mehta,Keyboard,Electronics,5,32.11,160.55,West,Debit Card
+ORD-00015,2025-10-18,CUST-0018,Meera Kapoor,Water Bottle,Accessories,1,14.86,14.86,East,Cash
+ORD-00016,2025-06-23,CUST-0006,Diya Patel,Pen Set,Office Supplies,2,5.76,11.52,East,UPI
+ORD-00017,2025-12-10,CUST-0016,Yash Chawla,Monitor,Electronics,3,200.39,601.17,East,Credit Card
+ORD-00018,2025-09-13,CUST-0008,Aditya Verma,Bookshelf,Furniture,1,129.97,129.97,East,Credit Card
+ORD-00019,2025-06-08,CUST-0023,Riya Menon,Printer Paper,Office Supplies,5,7.39,36.95,Central,UPI
+ORD-00020,2025-04-16,CUST-0018,Saanvi Rao,Printer Paper,Office Supplies,2,6.98,13.96,South,UPI
+ORD-00021,2025-10-31,CUST-0020,Ananya Singh,Wireless Mouse,Electronics,1,16.68,16.68,South,UPI
+ORD-00022,2025-10-15,CUST-0017,Tara Bose,Stapler,Office Supplies,4,11.61,46.44,North,Debit Card
+ORD-00023,2025-04-12,CUST-0013,Dev Malhotra,Stapler,Office Supplies,4,11.01,44.04,East,Net Banking
+ORD-00024,2025-07-27,CUST-0004,Meera Kapoor,Laptop Sleeve,Accessories,1,22.2,22.2,North,UPI
+ORD-00025,2025-06-10,CUST-0022,Om Prakash,Printer Paper,Office Supplies,4,7.53,30.12,East,Credit Card
+ORD-00026,2025-07-26,CUST-0020,Aarav Sharma,Bookshelf,Furniture,1,124.76,124.76,East,Net Banking
+ORD-00027,2025-07-26,CUST-0020,Neil Thomas,Notebook Pack,Office Supplies,3,8.18,24.54,East,Cash
+ORD-00028,2025-04-21,CUST-0001,Aditya Verma,Pen Set,Office Supplies,4,5.48,21.92,East,Cash
+ORD-00029,2025-12-25,CUST-0025,Tara Bose,Notebook Pack,Office Supplies,2,7.92,15.84,East,UPI
+ORD-00030,2025-11-08,CUST-0006,Kiara Das,Headphones,Electronics,1,44.73,44.73,South,Credit Card
+ORD-00031,2025-11-09,CUST-0011,Vivaan Gupta,Laptop Sleeve,Accessories,2,23.15,46.3,West,Cash
+ORD-00032,2025-08-30,CUST-0014,Aditya Verma,Water Bottle,Accessories,1,17.16,17.16,West,Net Banking
+ORD-00033,2025-12-30,CUST-0011,Tara Bose,Monitor,Electronics,4,183.04,732.16,West,Net Banking
+ORD-00034,2025-10-25,CUST-0005,Yash Chawla,Water Bottle,Accessories,2,14.48,28.96,East,Debit Card
+ORD-00035,2025-02-08,CUST-0018,Rohan Mishra,Printer Paper,Office Supplies,1,7.94,7.94,Central,UPI
+ORD-00036,2025-06-18,CUST-0005,Kabir Shah,Wireless Mouse,Electronics,4,18.69,74.76,North,UPI
+ORD-00037,2025-12-09,CUST-0013,Aarav Sharma,Keyboard,Electronics,1,33.7,33.7,North,UPI
+ORD-00038,2025-06-12,CUST-0010,Diya Patel,Wireless Mouse,Electronics,1,17.88,17.88,,Credit Card
+ORD-00039,2025-09-07,CUST-0024,Reyansh Jain,USB-C Hub,Electronics,4,38.69,154.76,Central,Credit Card
+ORD-00040,2025-02-01,CUST-0003,Saanvi Rao,Phone Stand,Accessories,2,13.9,27.8,West,Cash
+ORD-00041,2025-05-14,CUST-0012,Meera Kapoor,Wireless Mouse,Electronics,5,19.5,97.5,West,Debit Card
+ORD-00042,2025-04-08,CUST-0025,Meera Kapoor,Office Chair,Furniture,4,155.34,621.36,North,Credit Card
+ORD-00043,2025-04-06,CUST-0019,Saanvi Rao,Notebook Pack,Office Supplies,4,7.99,31.96,South,Credit Card
+ORD-00044,2025-04-10,CUST-0003,Isha Mehta,Bookshelf,Furniture,1,131.83,131.83,East,UPI
+ORD-00045,2025-02-16,CUST-0019,Rohan Mishra,Laptop Sleeve,Accessories,3,22.67,68.01,Central,Credit Card
+ORD-00046,2025-04-22,CUST-0015,Vivaan Gupta,Notebook Pack,Office Supplies,5,7.51,37.55,South,Credit Card
+ORD-00047,2025-06-19,CUST-0013,Ishaan Roy,Desk Lamp,Furniture,5,29.34,146.7,North,Credit Card
+ORD-00048,2025-09-20,CUST-0011,Arjun Nair,USB-C Hub,Electronics,4,41.0,164.0,West,Debit Card
+ORD-00049,2025-02-21,CUST-0016,Aditya Verma,Stapler,Office Supplies,3,11.47,34.41,South,Debit Card
+ORD-00050,2025-01-31,CUST-0011,Riya Menon,Laptop Sleeve,Accessories,4,21.82,87.28,East,Credit Card
+ORD-00051,2025-03-07,CUST-0017,Diya Patel,Pen Set,Office Supplies,3,5.35,16.05,Central,Credit Card
+ORD-00052,2025-02-22,CUST-0003,Vivaan Gupta,Monitor,Electronics,4,190.42,761.68,South,UPI
+ORD-00053,2025-10-17,CUST-0025,Kunal Sethi,Water Bottle,Accessories,0,17.66,17.66,Central,Credit Card
+ORD-00054,2025-08-01,CUST-0009,Kunal Sethi,Monitor,Electronics,3,190.55,571.65,Central,Debit Card
+ORD-00055,2025-04-18,CUST-0011,Saanvi Rao,Headphones,Electronics,1,54.43,54.43,East,Debit Card
+ORD-00056,2025-06-26,CUST-0020,Rohan Mishra,Printer Paper,Office Supplies,3,6.89,20.67,East,Net Banking
+ORD-00057,2025-04-11,CUST-0012,Rohan Mishra,Laptop Sleeve,Accessories,3,24.19,72.57,Central,Net Banking
+ORD-00058,2025-12-09,CUST-0015,Navya Iyer,Laptop Sleeve,Accessories,1,24.1,24.1,South,UPI
+ORD-00059,2025-10-22,CUST-0014,Vivaan Gupta,Headphones,Electronics,2,47.67,95.34,South,Debit Card
+ORD-00060,2025-07-10,CUST-0011,Yash Chawla,Monitor,Electronics,5,167.38,836.9,East,UPI
+ORD-00061,2025-05-13,CUST-0014,Meera Kapoor,Laptop Sleeve,Accessories,5,26.33,131.65,Central,Debit Card
+ORD-00062,2025-02-21,CUST-0014,Arjun Nair,Pen Set,Office Supplies,2,5.08,10.16,North,Net Banking
+ORD-00063,2025-09-01,CUST-0007,Arjun Nair,Pen Set,Office Supplies,4,5.29,21.16,East,UPI
+ORD-00064,2025-08-29,CUST-0019,Meera Kapoor,Pen Set,Office Supplies,4,5.88,23.52,East,UPI
+ORD-00065,2025-04-28,CUST-0025,Vivaan Gupta,Wireless Mouse,Electronics,1,20.38,20.38,West,Cash
+ORD-00066,2025-03-26,CUST-0001,Om Prakash,Headphones,Electronics,2,50.08,100.16,South,UPI
+ORD-00067,2025-07-19,CUST-0012,Navya Iyer,USB-C Hub,Electronics,2,42.76,85.52,West,UPI
+ORD-00068,2025-10-23,CUST-0008,Navya Iyer,Keyboard,Electronics,5,35.51,177.55,North,Cash
+ORD-00069,2025-08-20,CUST-0023,Aadhya Kulkarni,Pen Set,Office Supplies,2,5.57,11.14,South,Credit Card
+ORD-00070,2025-04-04,CUST-0024,Myra Joshi,Office Chair,Furniture,5,135.75,678.75,South,UPI
+ORD-00071,2025-07-14,CUST-0025,Om Prakash,Printer Paper,Office Supplies,1,7.47,7.47,Central,Net Banking
+ORD-00072,2025-12-29,CUST-0023,Saanvi Rao,Desk Lamp,Furniture,1,29.28,29.28,South,Net Banking
+ORD-00073,2025-11-05,CUST-0003,Aarav Sharma,Phone Stand,Accessories,5,13.71,68.55,South,UPI
+ORD-00074,2025-07-09,CUST-0008,Meera Kapoor,Bookshelf,Furniture,3,128.38,385.14,South,Debit Card
+ORD-00075,2025-05-03,CUST-0023,Ishaan Roy,Notebook Pack,Office Supplies,4,7.86,31.44,North,Cash
+ORD-00076,2025-02-04,CUST-0019,Myra Joshi,USB-C Hub,Electronics,4,37.83,151.32,East,Cash
+ORD-00077,2025-01-02,CUST-0001,Aarav Sharma,Water Bottle,Accessories,5,15.25,76.25,South,Debit Card
+ORD-00078,2025-02-14,CUST-0021,Om Prakash,Wireless Mouse,Electronics,1,17.27,17.27,East,Debit Card
+ORD-00079,2025-09-30,CUST-0018,Aarav Sharma,Printer Paper,Office Supplies,1,7.74,7.74,North,Net Banking
+ORD-00080,2025-11-16,CUST-0005,Arjun Nair,Monitor,Electronics,1,179.13,179.13,North,Credit Card
+ORD-00081,2025-12-31,CUST-0013,Aadhya Kulkarni,Study Desk,Furniture,4,-12.0,935.6,Central,Net Banking
+ORD-00082,2025-07-02,CUST-0004,Reyansh Jain,Monitor,Electronics,3,167.07,501.21,East,Credit Card
+ORD-00083,2025-03-05,CUST-0001,Myra Joshi,Desk Lamp,Furniture,2,25.55,51.1,West,Credit Card
+ORD-00084,2025-09-05,CUST-0004,Tara Bose,Printer Paper,Office Supplies,5,7.59,37.95,East,UPI
+ORD-00085,2025-12-05,CUST-0011,Dev Malhotra,Headphones,Electronics,4,50.36,201.44,East,UPI
+ORD-00086,2025-03-14,CUST-0021,Navya Iyer,Study Desk,Furniture,5,222.05,1110.25,South,Credit Card
+ORD-00087,2025-01-31,CUST-0011,Meera Kapoor,Stapler,Office Supplies,4,10.22,40.88,South,UPI
+ORD-00088,2025-02-15,CUST-0024,Aarav Sharma,Monitor,Electronics,3,182.68,548.04,East,Debit Card
+ORD-00089,2025-12-22,CUST-0013,Rohan Mishra,Study Desk,Furniture,2,211.57,423.14,West,UPI
+ORD-00090,2025-08-30,CUST-0024,Riya Menon,USB-C Hub,Electronics,2,38.04,76.08,South,UPI
+ORD-00091,2025-12-17,CUST-0015,Kabir Shah,Monitor,Electronics,5,167.51,837.55,North,Cash
+ORD-00092,2025-07-22,CUST-0016,Saanvi Rao,Printer Paper,Office Supplies,1,6.92,6.92,South,Credit Card
+ORD-00093,2025-09-22,CUST-0001,Tara Bose,USB-C Hub,Electronics,1,39.19,39.19,North,UPI
+ORD-00094,2025-12-19,CUST-0015,Yash Chawla,Water Bottle,Accessories,1,17.68,17.68,West,UPI
+ORD-00095,2025-09-27,CUST-0016,Om Prakash,Wireless Mouse,Electronics,5,18.55,92.75,North,Cash
+ORD-00096,2025-10-14,CUST-0001,Rohan Mishra,Monitor,Electronics,5,170.94,854.7,North,UPI
+ORD-00097,2025-04-16,CUST-0012,Rohan Mishra,Laptop Sleeve,Accessories,5,25.81,129.05,South,Cash
+ORD-00098,2025-03-26,CUST-0014,Om Prakash,Printer Paper,Office Supplies,2,7.75,15.5,West,UPI
+ORD-00099,2025-12-07,CUST-0008,Navya Iyer,Stapler,Office Supplies,5,11.36,56.8,West,Net Banking
+ORD-00100,2025-05-31,CUST-0010,Rohan Mishra,Stapler,Office Supplies,1,10.93,10.93,East,UPI
+ORD-00101,not-a-date,CUST-0007,Om Prakash,Backpack,Accessories,4,63.27,253.08,Central,UPI
+ORD-00102,2025-06-15,CUST-0007,Vivaan Gupta,USB-C Hub,Electronics,3,37.61,112.83,East,Debit Card
+ORD-00103,2025-12-30,CUST-0024,Aditya Verma,Office Chair,Furniture,4,156.55,626.2,South,Debit Card
+ORD-00104,2025-02-08,CUST-0002,Vivaan Gupta,Pen Set,Office Supplies,5,5.67,28.35,West,UPI
+ORD-00105,2025-05-11,CUST-0008,Diya Patel,Stapler,Office Supplies,1,11.9,11.9,South,Cash
+ORD-00106,2025-04-24,CUST-0004,Om Prakash,Office Chair,Furniture,5,159.88,799.4,Central,Debit Card
+ORD-00107,2025-08-07,CUST-0015,Kiara Das,Headphones,Electronics,1,47.17,47.17,West,Cash
+ORD-00108,2025-02-26,CUST-0003,Navya Iyer,Phone Stand,Accessories,3,11.31,33.93,Central,Cash
+ORD-00109,2025-09-16,CUST-0021,Saanvi Rao,Phone Stand,Accessories,1,11.73,11.73,East,UPI
+ORD-00110,2025-01-20,CUST-0015,Meera Kapoor,Headphones,Electronics,3,51.44,154.32,West,UPI
+ORD-00111,2025-10-21,CUST-0025,Tara Bose,Water Bottle,Accessories,2,15.52,31.04,Central,Credit Card
+ORD-00112,2025-07-04,CUST-0022,Vivaan Gupta,Office Chair,Furniture,4,157.65,630.6,West,Credit Card
+ORD-00113,2025-07-15,CUST-0023,Arjun Nair,Office Chair,Furniture,1,136.29,136.29,West,Debit Card
+ORD-00114,2025-03-28,CUST-0007,Om Prakash,Study Desk,Furniture,2,215.39,430.78,West,Debit Card
+ORD-00115,2025-12-13,CUST-0001,Arjun Nair,Phone Stand,Accessories,3,11.39,34.17,North,UPI
+ORD-00116,2025-05-17,CUST-0014,Myra Joshi,Notebook Pack,Office Supplies,5,7.38,36.9,South,UPI
+ORD-00117,2025-02-04,CUST-0011,Om Prakash,Notebook Pack,Office Supplies,5,7.29,36.45,North,Net Banking
+ORD-00118,2025-12-04,CUST-0003,Tara Bose,Wireless Mouse,Electronics,4,20.08,80.32,South,Debit Card
+ORD-00119,2025-10-20,CUST-0009,Kunal Sethi,Office Chair,Furniture,5,161.75,808.75,South,UPI
+ORD-00120,2025-10-20,CUST-0020,Isha Mehta,Headphones,Electronics,3,51.03,153.09,Central,UPI
+ORD-00121,2025-08-13,CUST-0021,Om Prakash,Notebook Pack,Office Supplies,4,7.44,29.76,South,Net Banking
+ORD-00122,2025-07-15,CUST-0013,Kiara Das,Wireless Mouse,Electronics,2,20.14,40.28,Central,UPI
+ORD-00123,2025-11-01,CUST-0018,Yash Chawla,Phone Stand,Accessories,3,12.31,36.93,South,Credit Card
+ORD-00124,2025-08-22,CUST-0007,Ananya Singh,Pen Set,Office Supplies,2,5.12,10.24,East,Cash
+ORD-00125,2025-06-08,CUST-0016,Kunal Sethi,Notebook Pack,Office Supplies,3,7.93,23.79,North,Debit Card
+ORD-00126,2025-03-26,CUST-0010,Vivaan Gupta,Study Desk,Furniture,2,205.93,,Central,UPI
+ORD-00127,2025-09-26,CUST-0005,Sara Khan,USB-C Hub,Electronics,2,38.85,77.7,North,UPI
+ORD-00128,2025-09-08,CUST-0008,Yash Chawla,Bookshelf,Furniture,2,133.05,266.1,South,UPI
+ORD-00129,2025-09-02,CUST-0020,Tara Bose,Printer Paper,Office Supplies,5,7.54,37.7,Central,Cash
+ORD-00130,2025-04-30,CUST-0014,Kabir Shah,Study Desk,Furniture,3,228.2,684.6,South,Cash
+ORD-00131,2025-06-28,CUST-0014,Saanvi Rao,USB-C Hub,Electronics,4,42.54,170.16,West,UPI
+ORD-00132,2025-07-14,CUST-0016,Aarav Sharma,Printer Paper,Office Supplies,4,7.23,28.92,West,Cash
+ORD-00133,2025-03-06,CUST-0015,Myra Joshi,Keyboard,Electronics,4,30.22,120.88,East,Debit Card
+ORD-00134,2025-09-11,CUST-0022,Navya Iyer,Backpack,Accessories,3,53.89,161.67,North,UPI
+ORD-00135,2025-12-14,CUST-0016,Riya Menon,Keyboard,Electronics,4,29.47,117.88,West,UPI
+ORD-00136,2025-09-22,CUST-0003,Neil Thomas,Stapler,Office Supplies,3,12.16,36.48,West,UPI
+ORD-00137,2025-09-22,CUST-0005,Saanvi Rao,Headphones,Electronics,1,54.44,54.44,West,UPI
+ORD-00138,2025-10-20,CUST-0015,Myra Joshi,Monitor,Electronics,3,198.35,595.05,West,UPI
+ORD-00139,2025-12-30,CUST-0003,Myra Joshi,Study Desk,Furniture,4,232.71,930.84,West,Debit Card
+ORD-00140,2025-04-03,CUST-0015,Riya Menon,Wireless Mouse,Electronics,4,17.04,68.16,South,Debit Card
+ORD-00141,2025-07-09,CUST-0004,Reyansh Jain,Pen Set,Office Supplies,4,5.16,20.64,South,UPI
+ORD-00142,2025-07-26,CUST-0015,Om Prakash,Monitor,Electronics,1,185.47,185.47,Central,UPI
+ORD-00143,2025-09-05,CUST-0024,Kiara Das,Water Bottle,Accessories,3,17.09,51.27,South,Debit Card
+ORD-00144,2025-10-19,CUST-0013,Aditya Verma,Monitor,Electronics,3,190.9,572.7,East,Credit Card
+ORD-00145,2025-02-20,CUST-0020,Yash Chawla,Headphones,Electronics,5,45.39,226.95,South,UPI
+ORD-00146,2025-02-12,CUST-0003,Aarav Sharma,Notebook Pack,Office Supplies,4,8.36,33.44,Central,Debit Card
+ORD-00147,2025-09-24,CUST-0006,Isha Mehta,Study Desk,Furniture,3,224.77,674.31,North,Debit Card
+ORD-00148,2025-09-02,CUST-0009,Vivaan Gupta,Laptop Sleeve,Accessories,4,26.34,105.36,West,UPI
+ORD-00149,2025-10-26,CUST-0020,Aditya Verma,Notebook Pack,Office Supplies,4,7.68,30.72,South,Cash
+ORD-00150,2025-05-13,CUST-0008,Saanvi Rao,Laptop Sleeve,Accessories,3,22.43,67.29,North,UPI
+ORD-00151,2025-12-17,CUST-0014,Om Prakash,Desk Lamp,Furniture,1,30.41,30.41,Central,Debit Card
+ORD-00152,2025-06-09,CUST-0010,Kunal Sethi,Backpack,Accessories,4,61.51,246.04,West,Debit Card
+ORD-00153,2025-03-06,CUST-0010,Om Prakash,Notebook Pack,Office Supplies,3,8.85,26.55,South,UPI
+ORD-00154,2025-10-12,CUST-0012,Isha Mehta,Wireless Mouse,Electronics,4,18.18,72.72,South,Credit Card
+ORD-00155,2025-08-26,CUST-0022,Aadhya Kulkarni,Wireless Mouse,Electronics,5,19.57,97.85,West,UPI
+ORD-00156,2025-12-14,CUST-0003,Saanvi Rao,Office Chair,Furniture,3,157.63,472.89,East,UPI
+ORD-00157,2025-11-17,CUST-0012,Vivaan Gupta,Stapler,Office Supplies,4,10.2,40.8,South,Net Banking
+ORD-00158,2025-08-03,CUST-0018,Aadhya Kulkarni,Pen Set,Office Supplies,1,4.96,4.96,North,UPI
+ORD-00159,2025-02-04,CUST-0011,Aditya Verma,Printer Paper,Office Supplies,3,8.11,24.33,North,Credit Card
+ORD-00160,2025-04-18,CUST-0012,Rohan Mishra,Printer Paper,Office Supplies,5,7.48,37.4,North,UPI
+ORD-00161,2025-01-05,CUST-0019,Arjun Nair,USB-C Hub,Electronics,2,43.53,87.06,Central,UPI
+ORD-00162,2025-10-13,CUST-0003,Aadhya Kulkarni,Office Chair,Furniture,3,162.31,486.93,East,UPI
+ORD-00163,2025-01-17,CUST-0020,Meera Kapoor,Keyboard,Electronics,5,30.8,154.0,Central,UPI
+ORD-00164,2025-11-02,CUST-0003,Kunal Sethi,Headphones,Electronics,1,54.87,54.87,North,Cash
+ORD-00165,2025-01-09,CUST-0016,Neil Thomas,Monitor,Electronics,4,192.96,771.84,West,Net Banking
+ORD-00166,2025-02-03,CUST-0023,Aadhya Kulkarni,Monitor,Electronics,4,167.68,670.72,West,Net Banking
+ORD-00167,2025-03-31,CUST-0022,Kabir Shah,Bookshelf,Furniture,2,111.78,223.56,East,UPI
+ORD-00168,2025-10-11,CUST-0005,Aadhya Kulkarni,Backpack,Accessories,5,63.82,319.1,West,Debit Card
+ORD-00169,2025-04-16,CUST-0001,Rohan Mishra,Laptop Sleeve,Accessories,4,21.79,87.16,North,Debit Card
+ORD-00170,2025-01-02,CUST-0002,Dev Malhotra,Bookshelf,Furniture,1,124.0,124.0,North,UPI
+ORD-00171,2025-12-24,CUST-0008,Diya Patel,Stapler,Office Supplies,5,10.48,52.4,South,UPI
+ORD-00172,2025-11-07,CUST-0002,Neil Thomas,Stapler,Office Supplies,2,11.84,23.68,West,UPI
+ORD-00173,2025-12-20,CUST-0022,Aditya Verma,Monitor,Electronics,5,197.92,989.6,East,UPI
+ORD-00174,2025-09-12,CUST-0021,Aarav Sharma,Notebook Pack,Office Supplies,5,7.27,36.35,Central,Cash
+ORD-00175,2025-06-16,CUST-0018,Navya Iyer,Printer Paper,Office Supplies,2,6.96,13.92,North,UPI
+ORD-00176,2025-07-04,CUST-0019,Rohan Mishra,Wireless Mouse,Electronics,3,19.21,57.63,North,UPI
+ORD-00177,2025-02-01,CUST-0021,Dev Malhotra,Headphones,Electronics,5,45.77,228.85,East,UPI
+ORD-00178,2025-09-26,CUST-0005,Saanvi Rao,Bookshelf,Furniture,1,115.15,115.15,West,UPI
+ORD-00179,2025-02-06,CUST-0019,Vivaan Gupta,Desk Lamp,Furniture,4,30.68,122.72,East,Cash
+ORD-00180,2025-08-12,CUST-0002,Dev Malhotra,Backpack,Accessories,3,60.06,180.18,East,Cash
+ORD-00181,2025-01-02,CUST-0012,Kunal Sethi,Headphones,Electronics,1,53.63,53.63,Central,Net Banking
+ORD-00182,2025-09-16,CUST-0005,Rohan Mishra,Desk Lamp,Furniture,3,25.3,75.9,Central,UPI
+ORD-00183,2025-10-09,CUST-0015,Rohan Mishra,Bookshelf,Furniture,1,133.87,133.87,East,Net Banking
+ORD-00184,2025-06-17,CUST-0020,Kunal Sethi,Water Bottle,Accessories,3,16.64,49.92,West,Debit Card
+ORD-00185,2025-11-15,CUST-0007,Kabir Shah,Notebook Pack,Office Supplies,3,7.46,22.38,West,UPI
+ORD-00186,2025-12-12,CUST-0008,Meera Kapoor,Phone Stand,Accessories,3,12.84,38.52,South,UPI
+ORD-00187,2025-07-16,CUST-0012,Kunal Sethi,Monitor,Electronics,4,192.92,771.68,East,Net Banking
+ORD-00188,2025-12-10,CUST-0004,Ananya Singh,Phone Stand,Accessories,1,12.65,12.65,Central,Net Banking
+ORD-00189,2025-09-10,CUST-0004,Aadhya Kulkarni,Keyboard,Electronics,3,32.14,96.42,South,Credit Card
+ORD-00190,2025-02-13,CUST-0004,Kabir Shah,Printer Paper,Office Supplies,5,7.21,36.05,Central,UPI
+ORD-00191,2025-02-04,CUST-0020,Meera Kapoor,Printer Paper,Office Supplies,2,7.46,14.92,Central,Debit Card
+ORD-00192,2025-08-12,CUST-0016,Navya Iyer,USB-C Hub,Electronics,3,39.13,117.39,North,UPI
+ORD-00193,2025-02-26,CUST-0024,Saanvi Rao,Headphones,Electronics,3,46.45,139.35,North,UPI
+ORD-00194,2025-08-03,CUST-0008,Rohan Mishra,Wireless Mouse,Electronics,4,16.8,67.2,South,UPI
+ORD-00195,2025-04-20,CUST-0004,Kabir Shah,Laptop Sleeve,Accessories,3,24.1,72.3,North,Debit Card
+ORD-00196,2025-03-24,CUST-0015,Saanvi Rao,Desk Lamp,Furniture,1,28.17,28.17,Central,UPI
+ORD-00197,2025-08-04,CUST-0015,Isha Mehta,Pen Set,Office Supplies,4,5.73,22.92,South,Credit Card
+ORD-00198,2025-08-27,CUST-0008,Sara Khan,Water Bottle,Accessories,4,17.17,68.68,Central,Credit Card
+ORD-00199,2025-05-06,CUST-0014,Rohan Mishra,Study Desk,Furniture,3,208.93,626.79,East,UPI
+ORD-00200,2025-08-17,CUST-0010,Kiara Das,Phone Stand,Accessories,3,12.66,37.98,Central,Credit Card
+ORD-00200,2025-08-17,CUST-0010,Kiara Das,Phone Stand,Accessories,3,12.66,37.98,Central,Credit Card
+ORD-00202,2025-12-03,CUST-0013,Rohan Mishra,Study Desk,Furniture,5,213.04,1065.2,East,Credit Card
+ORD-00203,2025-04-09,CUST-0013,Ananya Singh,Bookshelf,Furniture,4,116.3,465.2,South,Debit Card
+ORD-00204,2025-11-02,CUST-0013,Yash Chawla,Study Desk,Furniture,2,194.35,388.7,East,Credit Card
+ORD-00205,2025-01-21,CUST-0021,Arjun Nair,Phone Stand,Accessories,1,13.57,13.57,North,UPI
+ORD-00206,2025-01-21,CUST-0008,Tara Bose,Notebook Pack,Office Supplies,1,7.79,7.79,West,Cash
+ORD-00207,2025-06-27,CUST-0002,Tara Bose,Water Bottle,Accessories,1,15.5,15.5,East,Credit Card
+ORD-00208,2025-09-29,CUST-0001,Meera Kapoor,Headphones,Electronics,5,53.02,265.1,South,UPI
+ORD-00209,2025-09-15,CUST-0018,Kiara Das,Laptop Sleeve,Accessories,5,23.57,117.85,West,Credit Card
+ORD-00210,2025-02-26,CUST-0016,Vivaan Gupta,Desk Lamp,Furniture,2,25.47,50.94,East,Debit Card
+ORD-00211,2025-07-05,CUST-0002,Aditya Verma,Desk Lamp,Furniture,2,30.55,61.1,Central,Net Banking
+ORD-00212,2025-12-30,CUST-0020,Isha Mehta,Study Desk,Furniture,3,203.37,610.11,East,Net Banking
+ORD-00213,2025-10-09,CUST-0019,Riya Menon,Backpack,Accessories,4,61.2,244.8,East,Cash
+ORD-00214,2025-05-22,CUST-0017,Aditya Verma,Office Chair,Furniture,5,130.84,654.2,South,Net Banking
+ORD-00215,2025-09-04,CUST-0012,Navya Iyer,Stapler,Office Supplies,2,11.17,22.34,East,Credit Card
+ORD-00216,2025-03-01,CUST-0005,Navya Iyer,Study Desk,Furniture,4,227.64,910.56,North,UPI
+ORD-00217,2025-12-02,CUST-0006,Kunal Sethi,Printer Paper,Office Supplies,5,7.67,38.35,West,Cash
+ORD-00218,2025-11-03,CUST-0025,Meera Kapoor,Laptop Sleeve,Accessories,5,22.35,111.75,South,UPI
+ORD-00219,2025-07-03,CUST-0009,Tara Bose,Printer Paper,Office Supplies,3,7.4,22.2,South,UPI
+ORD-00220,2025-01-30,CUST-0019,Yash Chawla,Stapler,Office Supplies,5,10.95,54.75,East,UPI
+ORD-00221,2025-06-25,CUST-0008,Diya Patel,Wireless Mouse,Electronics,3,17.26,51.78,East,Net Banking
+ORD-00222,2025-03-08,CUST-0023,Navya Iyer,Keyboard,Electronics,2,29.11,58.22,South,Debit Card
+ORD-00223,2025-08-19,CUST-0005,Kunal Sethi,Bookshelf,Furniture,2,115.71,231.42,South,Net Banking
+ORD-00224,2025-06-28,CUST-0015,Tara Bose,Stapler,Office Supplies,5,11.09,55.45,West,Net Banking
+ORD-00225,2025-01-06,CUST-0022,Reyansh Jain,Headphones,Electronics,1,46.73,46.73,West,UPI
+ORD-00226,2025-11-04,CUST-0016,Ananya Singh,Headphones,Electronics,5,51.1,255.5,East,UPI
+ORD-00227,2025-05-29,CUST-0016,Diya Patel,Backpack,Accessories,4,61.93,247.72,West,Debit Card
+ORD-00228,2025-01-22,CUST-0010,Vivaan Gupta,Phone Stand,Accessories,4,12.73,50.92,South,UPI
+ORD-00229,2025-11-18,CUST-0009,Diya Patel,Notebook Pack,Office Supplies,2,8.69,17.38,East,Debit Card
+ORD-00230,2025-06-26,CUST-0020,Reyansh Jain,Monitor,Electronics,3,201.18,603.54,North,Cash
+ORD-00231,2025-05-16,CUST-0008,Saanvi Rao,Pen Set,Office Supplies,3,6.05,18.15,East,Cash
+ORD-00232,2025-08-03,CUST-0022,Arjun Nair,Notebook Pack,Office Supplies,1,7.8,7.8,South,Net Banking
+ORD-00233,2025-08-01,CUST-0013,Ananya Singh,Pen Set,Office Supplies,3,5.59,16.77,North,Credit Card
+ORD-00234,2025-02-08,CUST-0010,Kunal Sethi,Desk Lamp,Furniture,1,30.3,30.3,East,Credit Card
+ORD-00235,2025-08-18,CUST-0001,Riya Menon,Keyboard,Electronics,4,30.05,120.2,West,UPI
+ORD-00236,2025-05-04,CUST-0005,Rohan Mishra,Stapler,Office Supplies,2,9.96,19.92,East,UPI
+ORD-00237,2025-08-10,CUST-0011,Saanvi Rao,Monitor,Electronics,5,184.74,923.7,Central,Credit Card
+ORD-00238,2025-04-23,CUST-0015,Rohan Mishra,Printer Paper,Office Supplies,1,6.76,6.76,North,Credit Card
+ORD-00239,2025-06-01,CUST-0014,Aadhya Kulkarni,Bookshelf,Furniture,2,126.56,253.12,North,UPI
+ORD-00240,2025-08-20,CUST-0025,Vivaan Gupta,Laptop Sleeve,Accessories,4,24.88,99.52,East,UPI
+ORD-00241,2025-11-17,CUST-0017,Tara Bose,Headphones,Electronics,3,52.31,156.93,Central,UPI
+ORD-00242,2025-11-26,CUST-0019,Rohan Mishra,Study Desk,Furniture,3,233.5,700.5,Central,UPI
+ORD-00243,2025-08-16,CUST-0002,Neil Thomas,Wireless Mouse,Electronics,4,20.18,80.72,Central,UPI
+ORD-00244,2025-02-11,CUST-0019,Saanvi Rao,USB-C Hub,Electronics,3,39.37,118.11,West,Debit Card
+ORD-00245,2025-08-26,CUST-0011,Riya Menon,Bookshelf,Furniture,3,125.27,375.81,North,Debit Card
+ORD-00246,2025-12-20,CUST-0025,Myra Joshi,Headphones,Electronics,1,47.21,47.21,South,UPI
+ORD-00247,2025-10-27,CUST-0016,Vivaan Gupta,Office Chair,Furniture,4,154.42,617.68,North,UPI
+ORD-00248,2025-05-07,CUST-0004,Aditya Verma,Printer Paper,Office Supplies,1,6.82,6.82,Central,Credit Card
+ORD-00249,2025-07-05,CUST-0022,Meera Kapoor,Backpack,Accessories,4,58.45,233.8,North,UPI
+ORD-00250,2025-12-26,CUST-0012,Riya Menon,Phone Stand,Accessories,5,13.94,69.7,North,Net Banking
+ORD-00251,2025-03-30,CUST-0017,Ananya Singh,Printer Paper,Office Supplies,3,8.06,24.18,Central,UPI
+ORD-00252,2025-01-31,CUST-0014,Saanvi Rao,USB-C Hub,Electronics,2,42.52,85.04,North,Debit Card
+ORD-00253,2025-04-08,CUST-0006,Om Prakash,Notebook Pack,Office Supplies,5,8.65,43.25,East,UPI
+ORD-00254,2025-01-14,CUST-0010,Tara Bose,Laptop Sleeve,Accessories,1,21.86,21.86,East,Credit Card
+ORD-00255,2025-05-15,CUST-0020,Kabir Shah,Headphones,Electronics,1,51.38,51.38,East,Credit Card
+ORD-00256,2025-09-18,CUST-0020,Vivaan Gupta,Phone Stand,Accessories,4,13.63,54.52,South,UPI
+ORD-00257,2025-09-28,CUST-0010,Riya Menon,Laptop Sleeve,Accessories,4,25.83,103.32,Central,Credit Card
+ORD-00258,2025-01-18,CUST-0006,Isha Mehta,Study Desk,Furniture,5,217.73,1088.65,East,Debit Card
+ORD-00259,2025-03-27,CUST-0024,Diya Patel,Office Chair,Furniture,5,130.64,653.2,South,Credit Card
+ORD-00260,2025-07-07,CUST-0017,Arjun Nair,Notebook Pack,Office Supplies,2,7.25,14.5,West,UPI
+ORD-00261,2025-10-05,CUST-0016,Aadhya Kulkarni,Bookshelf,Furniture,3,131.64,394.92,East,Credit Card
+ORD-00262,2025-09-03,CUST-0006,Aadhya Kulkarni,Printer Paper,Office Supplies,2,8.16,16.32,North,Debit Card
+ORD-00263,2025-07-11,CUST-0023,Dev Malhotra,Stapler,Office Supplies,2,11.97,23.94,East,Credit Card
+ORD-00264,2025-04-20,CUST-0015,Aarav Sharma,Office Chair,Furniture,4,143.16,572.64,South,Debit Card
+ORD-00265,2025-02-11,CUST-0022,Om Prakash,Keyboard,Electronics,2,35.04,70.08,East,Debit Card
+ORD-00266,2025-03-10,CUST-0003,Riya Menon,USB-C Hub,Electronics,4,38.52,154.08,West,Credit Card
+ORD-00267,2025-06-14,CUST-0014,Dev Malhotra,Desk Lamp,Furniture,4,29.63,118.52,Central,Cash
+ORD-00268,2025-12-31,CUST-0008,Ishaan Roy,Laptop Sleeve,Accessories,4,23.75,95.0,North,UPI
+ORD-00269,2025-07-14,CUST-0005,Kabir Shah,Office Chair,Furniture,1,148.84,148.84,Central,UPI
+ORD-00270,2025-12-31,CUST-0018,Kiara Das,Bookshelf,Furniture,5,123.71,618.55,North,UPI
+ORD-00271,2025-01-23,CUST-0006,Tara Bose,Water Bottle,Accessories,2,17.62,35.24,West,Cash
+ORD-00272,2025-07-01,CUST-0004,Aadhya Kulkarni,Laptop Sleeve,Accessories,2,23.53,47.06,North,Debit Card
+ORD-00273,2025-01-31,CUST-0014,Ishaan Roy,Notebook Pack,Office Supplies,1,7.56,7.56,East,UPI
+ORD-00274,2025-01-07,CUST-0012,Vivaan Gupta,Keyboard,Electronics,2,33.27,66.54,Central,UPI
+ORD-00275,2025-11-18,CUST-0023,Om Prakash,Pen Set,Office Supplies,2,5.46,10.92,East,Debit Card
+ORD-00276,2025-12-17,CUST-0019,Saanvi Rao,Water Bottle,Accessories,5,16.3,81.5,North,Credit Card
+ORD-00277,2025-12-24,CUST-0010,Aditya Verma,Monitor,Electronics,2,203.01,406.02,North,Credit Card
+ORD-00278,2025-03-27,CUST-0009,Rohan Mishra,Stapler,Office Supplies,3,12.1,36.3,Central,UPI
+ORD-00279,2025-04-22,CUST-0006,Neil Thomas,Study Desk,Furniture,3,223.3,669.9,East,Credit Card
+ORD-00280,2025-08-04,CUST-0017,Neil Thomas,USB-C Hub,Electronics,4,38.15,152.6,East,Cash
+ORD-00281,2025-11-08,CUST-0005,Dev Malhotra,Printer Paper,Office Supplies,2,7.28,14.56,North,Debit Card
+ORD-00282,2025-02-26,CUST-0022,Myra Joshi,Office Chair,Furniture,2,139.54,279.08,East,Credit Card
+ORD-00283,2025-01-23,CUST-0015,Tara Bose,Laptop Sleeve,Accessories,3,25.78,77.34,Central,UPI
+ORD-00284,2025-10-14,CUST-0011,Rohan Mishra,Office Chair,Furniture,4,145.69,582.76,Central,UPI
+ORD-00285,2025-12-13,CUST-0007,Dev Malhotra,Bookshelf,Furniture,5,125.81,629.05,South,Net Banking
+ORD-00286,2025-10-25,CUST-0023,Yash Chawla,Study Desk,Furniture,4,225.39,901.56,North,UPI
+ORD-00287,2025-06-21,CUST-0008,Yash Chawla,Keyboard,Electronics,1,32.76,32.76,West,Net Banking
+ORD-00288,2025-02-07,CUST-0017,Myra Joshi,Pen Set,Office Supplies,3,6.11,18.33,East,Net Banking
+ORD-00289,2025-10-12,CUST-0004,Meera Kapoor,Study Desk,Furniture,3,209.0,627.0,Central,Credit Card
+ORD-00290,2025-01-14,CUST-0024,Vivaan Gupta,Printer Paper,Office Supplies,5,6.92,34.6,East,Credit Card
+ORD-00291,2025-04-18,CUST-0015,Arjun Nair,Printer Paper,Office Supplies,1,7.16,7.16,Central,Net Banking
+ORD-00292,2025-01-24,CUST-0012,Myra Joshi,Desk Lamp,Furniture,5,27.87,139.35,East,Net Banking
+ORD-00293,2025-10-16,CUST-0022,Aditya Verma,Stapler,Office Supplies,2,10.02,20.04,Central,UPI
+ORD-00294,2025-02-10,CUST-0010,Ishaan Roy,Monitor,Electronics,4,168.96,675.84,East,Cash
+ORD-00295,2025-11-24,CUST-0025,Neil Thomas,Notebook Pack,Office Supplies,4,7.56,30.24,West,UPI
+ORD-00296,2025-04-21,CUST-0010,Isha Mehta,Headphones,Electronics,3,48.59,145.77,South,Debit Card
+ORD-00297,2025-02-25,CUST-0011,Saanvi Rao,Pen Set,Office Supplies,1,5.09,5.09,South,Credit Card
+ORD-00298,2025-11-11,CUST-0001,Dev Malhotra,Wireless Mouse,Electronics,1,18.72,18.72,Central,Cash
+ORD-00299,2025-04-11,CUST-0011,Meera Kapoor,Laptop Sleeve,Accessories,3,23.36,70.08,East,Net Banking
+ORD-00300,2025-06-07,CUST-0020,Aditya Verma,Stapler,Office Supplies,3,11.94,35.82,South,Credit Card
+ORD-00301,2025-07-13,CUST-0015,Riya Menon,Pen Set,Office Supplies,2,5.34,10.68,West,Credit Card
+ORD-00302,2025-03-30,CUST-0012,Rohan Mishra,Desk Lamp,Furniture,5,28.88,144.4,Central,Debit Card
+ORD-00303,2025-05-02,CUST-0007,Saanvi Rao,Stapler,Office Supplies,2,10.7,21.4,Central,Debit Card
+ORD-00304,2025-12-06,CUST-0002,Reyansh Jain,Phone Stand,Accessories,3,12.52,37.56,East,UPI
+ORD-00305,2025-11-12,CUST-0016,Rohan Mishra,Stapler,Office Supplies,4,10.26,41.04,East,Cash
+ORD-00306,2025-01-18,CUST-0004,Isha Mehta,Stapler,Office Supplies,2,12.12,24.24,South,Cash
+ORD-00307,2025-02-02,CUST-0021,Diya Patel,Headphones,Electronics,1,46.13,46.13,West,Net Banking
+ORD-00308,2025-01-12,CUST-0003,Yash Chawla,Notebook Pack,Office Supplies,1,8.29,8.29,Central,Cash
+ORD-00309,2025-06-23,CUST-0006,Arjun Nair,Keyboard,Electronics,2,32.81,65.62,West,Net Banking
+ORD-00310,2025-08-04,CUST-0022,Vivaan Gupta,USB-C Hub,Electronics,4,35.59,142.36,South,Cash
+ORD-00311,2025-04-13,CUST-0012,Aadhya Kulkarni,Laptop Sleeve,Accessories,5,24.87,124.35,North,Debit Card
+ORD-00312,2025-03-01,CUST-0020,Vivaan Gupta,Bookshelf,Furniture,5,130.58,652.9,East,Debit Card
+ORD-00313,2025-04-17,CUST-0014,Yash Chawla,Wireless Mouse,Electronics,2,20.39,40.78,East,Cash
+ORD-00314,2025-06-15,CUST-0016,Sara Khan,Headphones,Electronics,5,54.71,273.55,South,UPI
+ORD-00315,2025-01-29,CUST-0004,Vivaan Gupta,Office Chair,Furniture,2,156.44,312.88,North,Debit Card
+ORD-00316,2025-04-27,CUST-0020,Ananya Singh,Phone Stand,Accessories,3,12.9,38.7,East,Debit Card
+ORD-00317,2025-04-19,CUST-0016,Aadhya Kulkarni,Keyboard,Electronics,2,31.71,63.42,Central,UPI
+ORD-00318,2025-04-26,CUST-0002,Tara Bose,USB-C Hub,Electronics,5,35.81,179.05,Central,Credit Card
+ORD-00319,2025-09-26,CUST-0018,Yash Chawla,Pen Set,Office Supplies,2,4.97,9.94,South,Debit Card
+ORD-00320,2025-03-02,CUST-0019,Saanvi Rao,Headphones,Electronics,4,51.73,206.92,Central,UPI
+ORD-00321,2025-04-21,CUST-0004,Dev Malhotra,Notebook Pack,Office Supplies,4,7.76,31.04,East,Credit Card
+ORD-00322,2025-11-21,CUST-0015,Ishaan Roy,Notebook Pack,Office Supplies,1,7.42,7.42,West,Credit Card
+ORD-00323,2025-10-11,CUST-0002,Arjun Nair,Study Desk,Furniture,1,221.02,221.02,North,Debit Card
+ORD-00324,2025-03-05,CUST-0013,Riya Menon,Keyboard,Electronics,4,35.78,143.12,North,Cash
+ORD-00325,2025-04-07,CUST-0014,Aditya Verma,Printer Paper,Office Supplies,1,6.78,6.78,North,Debit Card
+ORD-00326,2025-12-29,CUST-0015,Om Prakash,Desk Lamp,Furniture,3,25.52,76.56,West,Net Banking
+ORD-00327,2025-07-29,CUST-0011,Aditya Verma,Desk Lamp,Furniture,5,30.08,150.4,North,UPI
+ORD-00328,2025-07-15,CUST-0016,Kiara Das,Laptop Sleeve,Accessories,1,23.04,23.04,South,Credit Card
+ORD-00329,2025-09-21,CUST-0004,Kabir Shah,Wireless Mouse,Electronics,1,19.07,19.07,East,UPI
+ORD-00330,2025-04-18,CUST-0017,Arjun Nair,Phone Stand,Accessories,2,13.55,27.1,North,UPI
+ORD-00331,2025-03-11,CUST-0004,Om Prakash,Headphones,Electronics,1,50.52,50.52,North,Net Banking
+ORD-00332,2025-03-26,CUST-0022,Myra Joshi,Office Chair,Furniture,5,138.59,692.95,West,Net Banking
+ORD-00333,2025-08-15,CUST-0014,Kabir Shah,Stapler,Office Supplies,4,11.24,44.96,South,UPI
+ORD-00334,2025-05-25,CUST-0017,Vivaan Gupta,Study Desk,Furniture,4,222.53,890.12,West,Credit Card
+ORD-00335,2025-10-06,CUST-0018,Navya Iyer,Pen Set,Office Supplies,3,5.87,17.61,East,Debit Card
+ORD-00336,2025-12-25,CUST-0011,Kiara Das,Headphones,Electronics,1,49.65,49.65,West,UPI
+ORD-00337,2025-12-11,CUST-0009,Myra Joshi,Bookshelf,Furniture,1,129.02,129.02,West,Credit Card
+ORD-00338,2025-07-09,CUST-0011,Tara Bose,Backpack,Accessories,3,53.4,160.2,West,Debit Card
+ORD-00339,2025-10-09,CUST-0005,Vivaan Gupta,Laptop Sleeve,Accessories,5,23.69,118.45,West,Debit Card
+ORD-00340,2025-09-07,CUST-0004,Aarav Sharma,Water Bottle,Accessories,3,17.78,53.34,South,Cash
+ORD-00341,2025-04-07,CUST-0023,Diya Patel,Stapler,Office Supplies,1,10.38,10.38,South,Credit Card
+ORD-00342,2025-11-10,CUST-0023,Myra Joshi,Printer Paper,Office Supplies,5,7.1,35.5,West,Net Banking
+ORD-00343,2025-05-06,CUST-0017,Meera Kapoor,Keyboard,Electronics,3,33.96,101.88,West,Net Banking
+ORD-00344,2025-11-17,CUST-0010,Kunal Sethi,Office Chair,Furniture,4,146.99,587.96,South,UPI
+ORD-00345,2025-02-02,CUST-0014,Saanvi Rao,Study Desk,Furniture,4,222.78,891.12,North,Credit Card
+ORD-00346,2025-10-13,CUST-0015,Ishaan Roy,Monitor,Electronics,5,170.76,853.8,Central,Credit Card
+ORD-00347,2025-10-12,CUST-0022,Reyansh Jain,Stapler,Office Supplies,5,11.99,59.95,Central,Debit Card
+ORD-00348,2025-10-19,CUST-0003,Reyansh Jain,Phone Stand,Accessories,3,11.81,35.43,North,Credit Card
+ORD-00349,2025-06-07,CUST-0006,Yash Chawla,Keyboard,Electronics,4,28.96,115.84,West,Net Banking
+ORD-00350,2025-12-24,CUST-0010,Meera Kapoor,Backpack,Accessories,5,61.38,306.9,East,UPI
+ORD-00351,2025-12-06,CUST-0016,Kiara Das,Printer Paper,Office Supplies,5,7.4,37.0,South,UPI
+ORD-00352,2025-04-27,CUST-0016,Myra Joshi,Water Bottle,Accessories,2,16.45,32.9,Central,Debit Card
+ORD-00353,2025-05-21,CUST-0015,Saanvi Rao,Water Bottle,Accessories,3,16.52,49.56,West,Credit Card
+ORD-00354,2025-12-08,CUST-0012,Rohan Mishra,Printer Paper,Office Supplies,3,7.07,21.21,Central,Credit Card
+ORD-00355,2025-05-04,CUST-0020,Kiara Das,Laptop Sleeve,Accessories,2,23.68,47.36,West,Net Banking
+ORD-00356,2025-02-17,CUST-0005,Om Prakash,Stapler,Office Supplies,2,11.56,23.12,West,Cash
+ORD-00357,2025-01-18,CUST-0019,Neil Thomas,Headphones,Electronics,2,54.39,108.78,North,UPI
+ORD-00358,2025-03-30,CUST-0003,Aditya Verma,Printer Paper,Office Supplies,1,7.99,7.99,Central,UPI
+ORD-00359,2025-08-02,CUST-0012,Aadhya Kulkarni,Keyboard,Electronics,5,30.76,153.8,Central,Net Banking
+ORD-00360,2025-03-15,CUST-0005,Dev Malhotra,Wireless Mouse,Electronics,5,18.77,93.85,South,Debit Card
+ORD-00361,2025-01-21,CUST-0004,Myra Joshi,Keyboard,Electronics,3,30.63,91.89,Central,Net Banking
+ORD-00362,2025-01-17,CUST-0013,Reyansh Jain,Backpack,Accessories,1,64.44,64.44,Central,Debit Card
+ORD-00363,2025-03-31,CUST-0023,Dev Malhotra,Notebook Pack,Office Supplies,4,8.07,32.28,South,UPI
+ORD-00364,2025-02-10,CUST-0007,Meera Kapoor,Pen Set,Office Supplies,2,5.31,10.62,Central,UPI
+ORD-00365,2025-04-25,CUST-0020,Aarav Sharma,Notebook Pack,Office Supplies,4,8.74,34.96,North,Credit Card
+ORD-00366,2025-11-26,CUST-0025,Neil Thomas,Printer Paper,Office Supplies,1,8.37,8.37,South,Cash
+ORD-00367,2025-05-10,CUST-0011,Sara Khan,Office Chair,Furniture,5,132.79,663.95,Central,Debit Card
+ORD-00368,2025-02-20,CUST-0008,Saanvi Rao,Phone Stand,Accessories,5,12.77,63.85,West,Debit Card
+ORD-00369,2025-06-05,CUST-0019,Isha Mehta,Wireless Mouse,Electronics,1,20.09,20.09,West,UPI
+ORD-00370,2025-08-14,CUST-0014,Tara Bose,Study Desk,Furniture,3,196.64,589.92,South,Debit Card
+ORD-00371,2025-01-30,CUST-0003,Ishaan Roy,Printer Paper,Office Supplies,2,7.01,14.02,South,Cash
+ORD-00372,2025-11-07,CUST-0015,Kabir Shah,Notebook Pack,Office Supplies,2,8.49,16.98,South,UPI
+ORD-00373,2025-09-28,CUST-0021,Aditya Verma,Keyboard,Electronics,2,31.41,62.82,North,Credit Card
+ORD-00374,2025-05-28,CUST-0020,Saanvi Rao,Phone Stand,Accessories,1,13.37,13.37,South,Cash
+ORD-00375,2025-01-16,CUST-0011,Reyansh Jain,Backpack,Accessories,2,64.21,128.42,South,UPI
+ORD-00376,2025-02-14,CUST-0023,Kiara Das,Stapler,Office Supplies,2,10.14,20.28,West,Credit Card
+ORD-00377,2025-05-21,CUST-0016,Saanvi Rao,Phone Stand,Accessories,2,13.58,27.16,South,UPI
+ORD-00378,2025-03-07,CUST-0011,Sara Khan,Headphones,Electronics,4,48.95,195.8,Central,Net Banking
+ORD-00379,2025-03-09,CUST-0004,Kiara Das,Stapler,Office Supplies,2,11.62,23.24,Central,Credit Card
+ORD-00380,2025-11-07,CUST-0022,Arjun Nair,Keyboard,Electronics,3,31.19,93.57,East,Cash
+ORD-00381,2025-07-15,CUST-0009,Diya Patel,Bookshelf,Furniture,3,114.56,343.68,Central,UPI
+ORD-00382,2025-03-31,CUST-0005,Vivaan Gupta,Study Desk,Furniture,2,232.43,464.86,West,UPI
+ORD-00383,2025-01-28,CUST-0009,Tara Bose,Printer Paper,Office Supplies,5,8.03,40.15,Central,Credit Card
+ORD-00384,2025-07-08,CUST-0013,Myra Joshi,Phone Stand,Accessories,2,12.71,25.42,East,UPI
+ORD-00385,2025-05-24,CUST-0010,Reyansh Jain,Desk Lamp,Furniture,3,27.38,82.14,Central,UPI
+ORD-00386,2025-02-18,CUST-0004,Diya Patel,Notebook Pack,Office Supplies,2,8.88,17.76,South,UPI
+ORD-00387,2025-02-02,CUST-0004,Aditya Verma,Phone Stand,Accessories,3,13.87,41.61,Central,Net Banking
+ORD-00388,2025-03-01,CUST-0014,Kabir Shah,Monitor,Electronics,2,174.95,349.9,South,Debit Card
+ORD-00389,2025-03-02,CUST-0010,Kunal Sethi,Printer Paper,Office Supplies,2,6.8,13.6,East,UPI
+ORD-00390,2025-02-13,CUST-0023,Yash Chawla,Stapler,Office Supplies,1,10.68,10.68,Central,Debit Card
+ORD-00391,2025-12-01,CUST-0025,Kabir Shah,Backpack,Accessories,4,58.13,232.52,North,Net Banking
+ORD-00392,2025-05-27,CUST-0014,Tara Bose,Notebook Pack,Office Supplies,3,7.53,22.59,West,Debit Card
+ORD-00393,2025-11-03,CUST-0021,Riya Menon,Pen Set,Office Supplies,5,5.94,29.7,North,UPI
+ORD-00394,2025-09-28,CUST-0012,Om Prakash,Monitor,Electronics,2,172.72,345.44,West,Credit Card
+ORD-00395,2025-10-30,CUST-0014,Kunal Sethi,Notebook Pack,Office Supplies,5,7.8,39.0,North,Credit Card
+ORD-00396,2025-01-19,CUST-0009,Aditya Verma,Bookshelf,Furniture,5,128.97,644.85,West,UPI
+ORD-00397,2025-08-29,CUST-0016,Riya Menon,Bookshelf,Furniture,4,127.82,511.28,North,UPI
+ORD-00398,2025-10-17,CUST-0006,Meera Kapoor,Printer Paper,Office Supplies,5,8.27,41.35,West,UPI
+ORD-00399,2025-07-13,CUST-0019,Rohan Mishra,Keyboard,Electronics,3,33.3,99.9,Central,Debit Card
+ORD-00400,2025-01-01,CUST-0025,Tara Bose,Study Desk,Furniture,3,201.98,605.94,West,Credit Card
+ORD-00401,2025-11-17,CUST-0020,Kiara Das,Monitor,Electronics,1,185.15,185.15,South,Net Banking
+ORD-00402,2025-02-17,CUST-0004,Yash Chawla,Backpack,Accessories,3,60.27,180.81,South,UPI
+ORD-00403,2025-07-01,CUST-0017,Myra Joshi,Bookshelf,Furniture,2,132.34,264.68,Central,Net Banking
+ORD-00404,2025-04-27,CUST-0019,Kiara Das,Printer Paper,Office Supplies,3,7.51,22.53,North,UPI
+ORD-00405,2025-04-21,CUST-0002,Myra Joshi,Stapler,Office Supplies,4,11.35,45.4,South,Debit Card
+ORD-00406,2025-06-22,CUST-0024,Myra Joshi,Wireless Mouse,Electronics,4,18.04,72.16,West,UPI
+ORD-00407,2025-07-22,CUST-0025,Reyansh Jain,Pen Set,Office Supplies,1,5.77,5.77,Central,Debit Card
+ORD-00408,2025-11-05,CUST-0002,Aditya Verma,Printer Paper,Office Supplies,3,7.49,22.47,North,UPI
+ORD-00409,2025-04-16,CUST-0007,Diya Patel,Pen Set,Office Supplies,5,5.86,29.3,Central,Debit Card
+ORD-00410,2025-12-29,CUST-0014,Aadhya Kulkarni,Wireless Mouse,Electronics,3,19.34,58.02,East,UPI
+ORD-00411,2025-03-04,CUST-0018,Aarav Sharma,Keyboard,Electronics,2,35.47,70.94,Central,Net Banking
+ORD-00412,2025-05-14,CUST-0019,Sara Khan,USB-C Hub,Electronics,4,39.05,156.2,South,UPI
+ORD-00413,2025-11-23,CUST-0015,Neil Thomas,Headphones,Electronics,3,51.86,155.58,North,Net Banking
+ORD-00414,2025-07-05,CUST-0023,Saanvi Rao,Monitor,Electronics,4,183.57,734.28,Central,UPI
+ORD-00415,2025-03-11,CUST-0018,Isha Mehta,Laptop Sleeve,Accessories,4,23.41,93.64,West,Net Banking
+ORD-00416,2025-05-29,CUST-0012,Ishaan Roy,Wireless Mouse,Electronics,3,17.16,51.48,West,Credit Card
+ORD-00417,2025-10-29,CUST-0004,Diya Patel,Printer Paper,Office Supplies,1,7.85,7.85,North,Debit Card
+ORD-00418,2025-08-28,CUST-0017,Kiara Das,Printer Paper,Office Supplies,4,6.78,27.12,West,Net Banking
+ORD-00419,2025-11-20,CUST-0005,Aditya Verma,Stapler,Office Supplies,2,10.38,20.76,Central,UPI
+ORD-00420,2025-10-12,CUST-0022,Kabir Shah,Wireless Mouse,Electronics,5,17.65,88.25,South,UPI
+ORD-00421,2025-11-30,CUST-0022,Aarav Sharma,Pen Set,Office Supplies,4,5.11,20.44,East,Cash
+ORD-00422,2025-04-11,CUST-0004,Isha Mehta,Pen Set,Office Supplies,4,5.29,21.16,Central,Cash
+ORD-00423,2025-04-13,CUST-0019,Dev Malhotra,Phone Stand,Accessories,4,13.75,55.0,East,Credit Card
+ORD-00424,2025-03-15,CUST-0014,Aditya Verma,Pen Set,Office Supplies,5,5.8,29.0,West,Debit Card
+ORD-00425,2025-10-08,CUST-0019,Ishaan Roy,Headphones,Electronics,5,50.68,253.4,South,UPI
+ORD-00426,2025-04-04,CUST-0016,Kiara Das,Headphones,Electronics,2,47.55,95.1,Central,UPI
+ORD-00427,2025-09-20,CUST-0012,Yash Chawla,Headphones,Electronics,5,48.41,242.05,South,Credit Card
+ORD-00428,2025-09-08,CUST-0001,Isha Mehta,Headphones,Electronics,3,48.41,145.23,West,UPI
+ORD-00429,2025-09-13,CUST-0010,Yash Chawla,Backpack,Accessories,5,59.99,299.95,North,UPI
+ORD-00430,2025-06-12,CUST-0024,Tara Bose,Backpack,Accessories,1,63.1,63.1,South,Credit Card
+ORD-00431,2025-04-30,CUST-0018,Rohan Mishra,Keyboard,Electronics,2,32.63,65.26,Central,Debit Card
+ORD-00432,2025-06-28,CUST-0016,Om Prakash,Stapler,Office Supplies,3,10.71,32.13,Central,Cash
+ORD-00433,2025-10-23,CUST-0024,Meera Kapoor,Water Bottle,Accessories,2,17.61,35.22,Central,Net Banking
+ORD-00434,2025-12-04,CUST-0022,Dev Malhotra,USB-C Hub,Electronics,2,44.05,88.1,East,Credit Card
+ORD-00435,2025-01-08,CUST-0006,Navya Iyer,Notebook Pack,Office Supplies,4,8.55,34.2,Central,Credit Card
+ORD-00436,2025-10-06,CUST-0013,Kabir Shah,Pen Set,Office Supplies,1,5.5,5.5,Central,UPI
+ORD-00437,2025-09-13,CUST-0016,Vivaan Gupta,Stapler,Office Supplies,2,11.46,22.92,Central,UPI
+ORD-00438,2025-04-16,CUST-0007,Dev Malhotra,Keyboard,Electronics,2,32.93,65.86,West,UPI
+ORD-00439,2025-05-13,CUST-0017,Meera Kapoor,USB-C Hub,Electronics,3,37.45,112.35,East,UPI
+ORD-00440,2025-10-25,CUST-0022,Riya Menon,Office Chair,Furniture,2,135.85,271.7,South,UPI
+ORD-00441,2025-05-14,CUST-0012,Yash Chawla,Headphones,Electronics,1,47.72,47.72,North,UPI
+ORD-00442,2025-10-19,CUST-0021,Sara Khan,Wireless Mouse,Electronics,1,17.21,17.21,North,Debit Card
+ORD-00443,2025-09-13,CUST-0003,Om Prakash,Keyboard,Electronics,4,29.61,118.44,West,Debit Card
+ORD-00444,2025-05-23,CUST-0025,Ishaan Roy,Phone Stand,Accessories,3,11.78,35.34,West,Credit Card
+ORD-00445,2025-12-12,CUST-0011,Neil Thomas,Water Bottle,Accessories,1,15.89,15.89,East,Credit Card
+ORD-00446,2025-08-15,CUST-0024,Dev Malhotra,Phone Stand,Accessories,5,13.95,69.75,South,UPI
+ORD-00447,2025-08-19,CUST-0015,Om Prakash,Wireless Mouse,Electronics,1,17.21,17.21,North,Net Banking
+ORD-00448,2025-10-16,CUST-0007,Navya Iyer,Bookshelf,Furniture,2,131.36,262.72,West,Cash
+ORD-00449,2025-03-23,CUST-0018,Aditya Verma,Headphones,Electronics,4,45.31,181.24,East,Credit Card
+ORD-00450,2025-10-31,CUST-0005,Diya Patel,Laptop Sleeve,Accessories,3,23.84,71.52,West,UPI
+ORD-00451,2025-07-04,CUST-0008,Saanvi Rao,Laptop Sleeve,Accessories,3,24.24,72.72,South,Credit Card
+ORD-00452,2025-09-08,CUST-0017,Tara Bose,Stapler,Office Supplies,4,12.3,49.2,North,Debit Card
+ORD-00453,2025-01-09,CUST-0003,Saanvi Rao,USB-C Hub,Electronics,5,40.04,200.2,Central,Credit Card
+ORD-00454,2025-02-04,CUST-0019,Aditya Verma,Laptop Sleeve,Accessories,4,26.76,107.04,Central,Net Banking
+ORD-00455,2025-04-27,CUST-0005,Kabir Shah,Monitor,Electronics,2,185.27,370.54,Central,UPI
+ORD-00456,2025-06-05,CUST-0002,Saanvi Rao,Printer Paper,Office Supplies,2,7.86,15.72,East,Net Banking
+ORD-00457,2025-10-06,CUST-0018,Aadhya Kulkarni,Water Bottle,Accessories,2,17.17,34.34,East,Debit Card
+ORD-00458,2025-10-31,CUST-0021,Neil Thomas,Pen Set,Office Supplies,5,5.45,27.25,West,UPI
+ORD-00459,2025-05-25,CUST-0018,Neil Thomas,Headphones,Electronics,2,52.17,104.34,West,Cash
+ORD-00460,2025-10-20,CUST-0013,Aadhya Kulkarni,USB-C Hub,Electronics,1,43.31,43.31,South,Debit Card
+ORD-00461,2025-04-08,CUST-0023,Sara Khan,Monitor,Electronics,1,202.28,202.28,South,Cash
+ORD-00462,2025-02-05,CUST-0004,Rohan Mishra,Keyboard,Electronics,2,32.56,65.12,North,UPI
+ORD-00463,2025-04-13,CUST-0006,Ishaan Roy,Water Bottle,Accessories,1,14.59,14.59,South,Debit Card
+ORD-00464,2025-01-01,CUST-0011,Rohan Mishra,Office Chair,Furniture,1,155.21,155.21,East,Credit Card
+ORD-00465,2025-02-06,CUST-0019,Diya Patel,Pen Set,Office Supplies,1,5.74,5.74,East,Debit Card
+ORD-00466,2025-10-28,CUST-0005,Vivaan Gupta,Notebook Pack,Office Supplies,2,7.46,14.92,South,Cash
+ORD-00467,2025-01-24,CUST-0014,Sara Khan,Pen Set,Office Supplies,5,5.95,29.75,South,Net Banking
+ORD-00468,2025-07-16,CUST-0021,Reyansh Jain,Office Chair,Furniture,3,133.46,400.38,South,Net Banking
+ORD-00469,2025-06-04,CUST-0015,Saanvi Rao,USB-C Hub,Electronics,2,41.96,83.92,Central,UPI
+ORD-00470,2025-04-04,CUST-0019,Navya Iyer,Desk Lamp,Furniture,2,27.8,55.6,East,Cash
+ORD-00471,2025-07-16,CUST-0008,Kiara Das,Study Desk,Furniture,4,210.47,841.88,East,Debit Card
+ORD-00472,2025-05-15,CUST-0006,Ananya Singh,Phone Stand,Accessories,3,11.82,35.46,West,Cash
+ORD-00473,2025-08-25,CUST-0019,Myra Joshi,Desk Lamp,Furniture,4,25.47,101.88,East,UPI
+ORD-00474,2025-02-01,CUST-0005,Riya Menon,Pen Set,Office Supplies,2,5.16,10.32,South,Credit Card
+ORD-00475,2025-01-17,CUST-0018,Kiara Das,Stapler,Office Supplies,5,10.86,54.3,South,Credit Card
+ORD-00476,2025-12-28,CUST-0004,Saanvi Rao,Monitor,Electronics,5,193.1,965.5,West,UPI
+ORD-00477,2025-03-07,CUST-0005,Arjun Nair,Backpack,Accessories,3,57.21,171.63,West,Net Banking
+ORD-00478,2025-11-16,CUST-0025,Rohan Mishra,Stapler,Office Supplies,5,12.01,60.05,South,UPI
+ORD-00479,2025-06-15,CUST-0012,Riya Menon,Desk Lamp,Furniture,1,26.09,26.09,Central,UPI
+ORD-00480,2025-08-28,CUST-0008,Dev Malhotra,Laptop Sleeve,Accessories,5,25.48,127.4,North,Cash
+ORD-00481,2025-01-03,CUST-0010,Om Prakash,Wireless Mouse,Electronics,3,18.89,56.67,North,UPI
+ORD-00482,2025-10-30,CUST-0018,Vivaan Gupta,Water Bottle,Accessories,2,14.49,28.98,South,Credit Card
+ORD-00483,2025-07-13,CUST-0010,Diya Patel,Printer Paper,Office Supplies,1,7.74,7.74,Central,UPI
+ORD-00484,2025-06-27,CUST-0007,Meera Kapoor,Phone Stand,Accessories,4,12.4,49.6,West,Credit Card
+ORD-00485,2025-04-05,CUST-0009,Aarav Sharma,Stapler,Office Supplies,4,11.9,47.6,North,UPI
+ORD-00486,2025-07-24,CUST-0010,Aarav Sharma,Headphones,Electronics,1,47.02,47.02,Central,Cash
+ORD-00487,2025-02-18,CUST-0012,Ananya Singh,Pen Set,Office Supplies,3,5.33,15.99,North,UPI
+ORD-00488,2025-07-25,CUST-0017,Dev Malhotra,Monitor,Electronics,4,169.19,676.76,East,Cash
+ORD-00489,2025-05-13,CUST-0015,Vivaan Gupta,USB-C Hub,Electronics,1,37.39,37.39,East,Net Banking
+ORD-00490,2025-11-23,CUST-0017,Yash Chawla,Desk Lamp,Furniture,4,25.79,103.16,South,Debit Card
+ORD-00491,2025-11-03,CUST-0021,Neil Thomas,Laptop Sleeve,Accessories,5,24.08,120.4,North,Credit Card
+ORD-00492,2025-06-23,CUST-0024,Diya Patel,Bookshelf,Furniture,5,109.57,547.85,North,UPI
+ORD-00493,2025-05-05,CUST-0012,Neil Thomas,USB-C Hub,Electronics,2,40.64,81.28,East,UPI
+ORD-00494,2025-03-13,CUST-0017,Dev Malhotra,Laptop Sleeve,Accessories,2,22.73,45.46,North,Debit Card
+ORD-00495,2025-11-22,CUST-0003,Arjun Nair,Phone Stand,Accessories,1,11.82,11.82,North,Net Banking
+ORD-00496,2025-06-04,CUST-0005,Navya Iyer,Printer Paper,Office Supplies,3,6.97,20.91,Central,UPI
+ORD-00497,2025-08-26,CUST-0009,Aarav Sharma,Headphones,Electronics,5,47.55,237.75,South,UPI
+ORD-00498,2025-05-12,CUST-0002,Vivaan Gupta,Stapler,Office Supplies,2,10.76,21.52,East,Credit Card
+ORD-00499,2025-05-05,CUST-0011,Meera Kapoor,USB-C Hub,Electronics,2,40.86,81.72,Central,Debit Card
+ORD-00500,2025-03-16,CUST-0023,Yash Chawla,Pen Set,Office Supplies,5,6.07,30.35,North,UPI
+ORD-00501,2025-09-13,CUST-0002,Ananya Singh,Laptop Sleeve,Accessories,1,22.17,22.17,West,Debit Card
+ORD-00502,2025-02-12,CUST-0016,Om Prakash,Monitor,Electronics,3,171.46,514.38,Central,Net Banking
+ORD-00503,2025-03-14,CUST-0003,Aarav Sharma,Study Desk,Furniture,5,223.85,1119.25,East,Cash
+ORD-00504,2025-10-27,CUST-0014,Myra Joshi,Desk Lamp,Furniture,4,30.78,123.12,Central,Net Banking
+ORD-00505,2025-06-11,CUST-0002,Vivaan Gupta,Bookshelf,Furniture,1,118.59,118.59,Central,Debit Card
+ORD-00506,2025-04-29,CUST-0024,Vivaan Gupta,Wireless Mouse,Electronics,3,19.0,57.0,East,Credit Card
+ORD-00507,2025-12-01,CUST-0021,Riya Menon,Pen Set,Office Supplies,5,5.16,25.8,West,Debit Card
+ORD-00508,2025-12-24,CUST-0013,Kiara Das,Wireless Mouse,Electronics,2,18.66,37.32,West,Debit Card
+ORD-00509,2025-04-16,CUST-0021,Vivaan Gupta,Keyboard,Electronics,5,31.48,157.4,South,UPI
+ORD-00510,2025-05-26,CUST-0015,Ananya Singh,Stapler,Office Supplies,4,10.21,40.84,North,Credit Card
+ORD-00511,2025-08-27,CUST-0025,Ishaan Roy,Printer Paper,Office Supplies,2,7.07,14.14,North,Debit Card
+ORD-00512,2025-02-07,CUST-0022,Riya Menon,Office Chair,Furniture,4,149.3,597.2,Central,Net Banking
+ORD-00513,2025-07-30,CUST-0011,Meera Kapoor,Water Bottle,Accessories,2,15.84,31.68,West,Credit Card
+ORD-00514,2025-06-07,CUST-0016,Sara Khan,Headphones,Electronics,5,54.09,270.45,South,Credit Card
+ORD-00515,2025-10-20,CUST-0020,Kiara Das,Bookshelf,Furniture,5,118.34,591.7,West,Cash
+ORD-00516,2025-05-01,CUST-0012,Riya Menon,Desk Lamp,Furniture,2,28.19,56.38,West,UPI
+ORD-00517,2025-05-21,CUST-0009,Aditya Verma,Wireless Mouse,Electronics,3,19.33,57.99,East,Credit Card
+ORD-00518,2025-07-22,CUST-0009,Kabir Shah,Bookshelf,Furniture,2,117.13,234.26,West,Debit Card
+ORD-00519,2025-01-26,CUST-0008,Kiara Das,Water Bottle,Accessories,2,14.73,29.46,East,UPI
+ORD-00520,2025-03-02,CUST-0019,Kabir Shah,Stapler,Office Supplies,3,10.84,32.52,South,Net Banking
+ORD-00521,2025-11-12,CUST-0019,Riya Menon,Backpack,Accessories,2,59.38,118.76,West,Net Banking
+ORD-00522,2025-10-03,CUST-0007,Ishaan Roy,Printer Paper,Office Supplies,3,8.11,24.33,East,Cash
+ORD-00523,2025-12-21,CUST-0003,Kunal Sethi,Office Chair,Furniture,5,149.56,747.8,South,UPI
+ORD-00524,2025-09-02,CUST-0002,Riya Menon,Notebook Pack,Office Supplies,5,8.86,44.3,West,Net Banking
+ORD-00525,2025-11-06,CUST-0024,Yash Chawla,Headphones,Electronics,2,54.06,108.12,North,Cash
+ORD-00526,2025-07-31,CUST-0001,Meera Kapoor,Stapler,Office Supplies,5,9.99,49.95,West,Credit Card
+ORD-00527,2025-12-08,CUST-0003,Meera Kapoor,Headphones,Electronics,4,50.17,200.68,South,UPI
+ORD-00528,2025-01-10,CUST-0019,Rohan Mishra,Notebook Pack,Office Supplies,2,8.7,17.4,Central,UPI
+ORD-00529,2025-03-29,CUST-0012,Navya Iyer,Bookshelf,Furniture,3,120.3,360.9,North,Cash
+ORD-00530,2025-01-02,CUST-0020,Ananya Singh,Office Chair,Furniture,3,141.05,423.15,South,UPI
+ORD-00531,2025-11-18,CUST-0022,Kunal Sethi,Office Chair,Furniture,5,142.4,712.0,West,Net Banking
+ORD-00532,2025-07-26,CUST-0007,Ananya Singh,Bookshelf,Furniture,1,112.24,112.24,North,Credit Card
+ORD-00533,2025-06-08,CUST-0006,Navya Iyer,Monitor,Electronics,4,186.71,746.84,Central,UPI
+ORD-00534,2025-07-15,CUST-0025,Ishaan Roy,Headphones,Electronics,2,54.49,108.98,West,Cash
+ORD-00535,2025-10-17,CUST-0024,Myra Joshi,Pen Set,Office Supplies,5,5.18,25.9,North,UPI
+ORD-00536,2025-08-05,CUST-0022,Ananya Singh,Wireless Mouse,Electronics,5,18.17,90.85,South,Debit Card
+ORD-00537,2025-02-12,CUST-0013,Dev Malhotra,Desk Lamp,Furniture,1,29.66,29.66,West,Debit Card
+ORD-00538,2025-06-25,CUST-0015,Kabir Shah,USB-C Hub,Electronics,2,44.08,88.16,North,Debit Card
+ORD-00539,2025-09-24,CUST-0024,Aarav Sharma,Laptop Sleeve,Accessories,4,23.84,95.36,East,UPI
+ORD-00540,2025-05-16,CUST-0011,Riya Menon,Pen Set,Office Supplies,1,5.09,5.09,South,UPI
+ORD-00541,2025-11-18,CUST-0002,Navya Iyer,Printer Paper,Office Supplies,4,8.13,32.52,West,Net Banking
+ORD-00542,2025-04-14,CUST-0008,Neil Thomas,USB-C Hub,Electronics,4,43.15,172.6,South,Credit Card
+ORD-00543,2025-01-25,CUST-0013,Aarav Sharma,Stapler,Office Supplies,1,11.16,11.16,Central,Net Banking
+ORD-00544,2025-06-19,CUST-0018,Ishaan Roy,Bookshelf,Furniture,3,112.31,336.93,North,UPI
+ORD-00545,2025-08-17,CUST-0020,Kunal Sethi,Wireless Mouse,Electronics,4,18.18,72.72,North,Cash
+ORD-00546,2025-08-14,CUST-0002,Kabir Shah,Printer Paper,Office Supplies,1,7.51,7.51,South,UPI
+ORD-00547,2025-12-17,CUST-0012,Dev Malhotra,USB-C Hub,Electronics,3,37.41,112.23,East,UPI
+ORD-00548,2025-02-20,CUST-0005,Myra Joshi,Notebook Pack,Office Supplies,3,7.81,23.43,East,Cash
+ORD-00549,2025-03-09,CUST-0005,Tara Bose,Printer Paper,Office Supplies,1,8.31,8.31,Central,Credit Card
+ORD-00550,2025-05-28,CUST-0021,Saanvi Rao,Wireless Mouse,Electronics,2,20.62,41.24,East,Credit Card
+ORD-00551,2025-03-31,CUST-0025,Dev Malhotra,Desk Lamp,Furniture,1,28.69,28.69,West,UPI
+ORD-00552,2025-11-15,CUST-0016,Aadhya Kulkarni,USB-C Hub,Electronics,5,39.28,196.4,South,UPI
+ORD-00553,2025-02-18,CUST-0006,Navya Iyer,Pen Set,Office Supplies,3,4.99,14.97,South,UPI
+ORD-00554,2025-07-15,CUST-0025,Rohan Mishra,Headphones,Electronics,2,54.43,108.86,Central,Credit Card
+ORD-00555,2025-08-30,CUST-0014,Sara Khan,Office Chair,Furniture,1,153.01,153.01,South,Credit Card
+ORD-00556,2025-04-21,CUST-0023,Aadhya Kulkarni,Bookshelf,Furniture,3,109.19,327.57,West,UPI
+ORD-00557,2025-04-24,CUST-0023,Isha Mehta,Phone Stand,Accessories,5,13.55,67.75,North,UPI
+ORD-00558,2025-02-12,CUST-0002,Kiara Das,Pen Set,Office Supplies,2,5.96,11.92,North,Debit Card
+ORD-00559,2025-12-08,CUST-0002,Om Prakash,Pen Set,Office Supplies,1,5.6,5.6,West,UPI
+ORD-00560,2025-12-01,CUST-0015,Navya Iyer,Stapler,Office Supplies,5,10.86,54.3,Central,Credit Card
+ORD-00561,2025-10-17,CUST-0005,Myra Joshi,Monitor,Electronics,3,169.07,507.21,Central,Cash
+ORD-00562,2025-12-20,CUST-0008,Navya Iyer,USB-C Hub,Electronics,2,37.2,74.4,South,Net Banking
+ORD-00563,2025-07-07,CUST-0005,Kiara Das,Keyboard,Electronics,2,35.59,71.18,North,UPI
+ORD-00564,2025-02-04,CUST-0022,Rohan Mishra,Office Chair,Furniture,4,153.08,612.32,North,Cash
+ORD-00565,2025-07-17,CUST-0016,Yash Chawla,Monitor,Electronics,5,206.22,1031.1,East,Net Banking
+ORD-00566,2025-11-04,CUST-0024,Isha Mehta,Stapler,Office Supplies,2,10.21,20.42,Central,Credit Card
+ORD-00567,2025-12-03,CUST-0010,Diya Patel,Keyboard,Electronics,4,32.64,130.56,Central,Debit Card
+ORD-00568,2025-07-18,CUST-0023,Isha Mehta,Monitor,Electronics,5,206.05,1030.25,East,Net Banking
+ORD-00569,2025-06-09,CUST-0012,Arjun Nair,Monitor,Electronics,4,186.16,744.64,Central,Net Banking
+ORD-00570,2025-06-16,CUST-0010,Aditya Verma,Notebook Pack,Office Supplies,5,7.84,39.2,West,Net Banking
+ORD-00571,2025-03-13,CUST-0019,Yash Chawla,Water Bottle,Accessories,2,14.72,29.44,South,Debit Card
+ORD-00572,2025-01-29,CUST-0020,Om Prakash,Pen Set,Office Supplies,3,5.49,16.47,West,UPI
+ORD-00573,2025-03-12,CUST-0003,Neil Thomas,Printer Paper,Office Supplies,5,7.76,38.8,West,Debit Card
+ORD-00574,2025-01-13,CUST-0004,Ishaan Roy,Wireless Mouse,Electronics,2,17.49,34.98,Central,UPI
+ORD-00575,2025-04-14,CUST-0010,Rohan Mishra,Printer Paper,Office Supplies,5,7.11,35.55,West,Debit Card
+ORD-00576,2025-07-08,CUST-0024,Riya Menon,Wireless Mouse,Electronics,4,20.63,82.52,West,UPI
+ORD-00577,2025-01-15,CUST-0009,Navya Iyer,Notebook Pack,Office Supplies,2,7.29,14.58,West,Credit Card
+ORD-00578,2025-02-26,CUST-0002,Sara Khan,Desk Lamp,Furniture,5,25.93,129.65,East,Debit Card
+ORD-00579,2025-02-24,CUST-0007,Kunal Sethi,Monitor,Electronics,3,203.64,610.92,South,UPI
+ORD-00580,2025-07-16,CUST-0016,Meera Kapoor,Study Desk,Furniture,4,198.33,793.32,North,Credit Card
+ORD-00581,2025-07-05,CUST-0017,Aarav Sharma,Stapler,Office Supplies,5,11.4,57.0,North,Net Banking
+ORD-00582,2025-11-12,CUST-0024,Aarav Sharma,USB-C Hub,Electronics,4,38.57,154.28,West,Credit Card
+ORD-00583,2025-02-10,CUST-0011,Neil Thomas,Pen Set,Office Supplies,1,5.22,5.22,East,Credit Card
+ORD-00584,2025-06-09,CUST-0024,Vivaan Gupta,Backpack,Accessories,4,57.03,228.12,East,Debit Card
+ORD-00585,2025-04-29,CUST-0011,Diya Patel,Desk Lamp,Furniture,4,28.02,112.08,West,UPI
+ORD-00586,2025-03-08,CUST-0009,Aadhya Kulkarni,Pen Set,Office Supplies,4,5.74,22.96,North,UPI
+ORD-00587,2025-03-05,CUST-0021,Vivaan Gupta,USB-C Hub,Electronics,4,39.33,157.32,South,UPI
+ORD-00588,2025-03-25,CUST-0019,Aarav Sharma,Stapler,Office Supplies,4,10.31,41.24,North,UPI
+ORD-00589,2025-09-19,CUST-0021,Yash Chawla,Phone Stand,Accessories,5,11.77,58.85,South,UPI
+ORD-00590,2025-02-09,CUST-0013,Riya Menon,Wireless Mouse,Electronics,3,18.76,56.28,North,Credit Card
+ORD-00591,2025-01-12,CUST-0007,Aditya Verma,Study Desk,Furniture,3,209.17,627.51,West,Cash
+ORD-00592,2025-12-30,CUST-0013,Neil Thomas,Pen Set,Office Supplies,1,5.53,5.53,South,Credit Card
+ORD-00593,2025-12-03,CUST-0019,Rohan Mishra,Pen Set,Office Supplies,3,5.03,15.09,East,UPI
+ORD-00594,2025-08-05,CUST-0006,Aadhya Kulkarni,Pen Set,Office Supplies,2,5.72,11.44,Central,UPI
+ORD-00595,2025-08-12,CUST-0001,Ananya Singh,Laptop Sleeve,Accessories,1,26.78,26.78,South,UPI
+ORD-00596,2025-06-21,CUST-0023,Myra Joshi,Stapler,Office Supplies,3,11.05,33.15,West,Debit Card
+ORD-00597,2025-09-19,CUST-0018,Neil Thomas,Headphones,Electronics,1,52.96,52.96,North,Debit Card
+ORD-00598,2025-08-25,CUST-0020,Om Prakash,Printer Paper,Office Supplies,4,7.46,29.84,North,Cash
+ORD-00599,2025-06-16,CUST-0020,Reyansh Jain,Printer Paper,Office Supplies,4,8.16,32.64,Central,UPI
+ORD-00600,2025-08-19,CUST-0009,Kiara Das,USB-C Hub,Electronics,2,41.31,82.62,North,Cash
+ORD-00601,2025-10-11,CUST-0018,Sara Khan,Pen Set,Office Supplies,4,6.11,24.44,West,Credit Card
+ORD-00602,2025-05-16,CUST-0011,Dev Malhotra,Office Chair,Furniture,3,156.41,469.23,North,Net Banking
+ORD-00603,2025-05-15,CUST-0013,Ishaan Roy,Water Bottle,Accessories,3,16.99,50.97,Central,UPI
+ORD-00604,2025-06-17,CUST-0006,Om Prakash,Pen Set,Office Supplies,3,5.85,17.55,West,Net Banking
+ORD-00605,2025-05-08,CUST-0010,Kunal Sethi,Notebook Pack,Office Supplies,1,7.55,7.55,North,Credit Card
+ORD-00606,2025-08-17,CUST-0019,Ishaan Roy,Wireless Mouse,Electronics,1,20.29,20.29,Central,Debit Card
+ORD-00607,2025-09-25,CUST-0003,Aadhya Kulkarni,Stapler,Office Supplies,2,10.17,20.34,West,Credit Card
+ORD-00608,2025-12-15,CUST-0004,Arjun Nair,Pen Set,Office Supplies,5,5.19,25.95,North,Debit Card
+ORD-00609,2025-05-25,CUST-0005,Aditya Verma,Pen Set,Office Supplies,2,5.59,11.18,Central,Debit Card
+ORD-00610,2025-11-19,CUST-0020,Kiara Das,Notebook Pack,Office Supplies,4,8.45,33.8,West,UPI
+ORD-00611,2025-11-02,CUST-0020,Saanvi Rao,Laptop Sleeve,Accessories,1,23.49,23.49,North,Net Banking
+ORD-00612,2025-06-24,CUST-0004,Tara Bose,Monitor,Electronics,5,177.63,888.15,North,Debit Card
+ORD-00613,2025-04-01,CUST-0018,Ananya Singh,Pen Set,Office Supplies,2,5.1,10.2,North,UPI
+ORD-00614,2025-07-20,CUST-0018,Sara Khan,Pen Set,Office Supplies,5,5.03,25.15,East,UPI
+ORD-00615,2025-06-04,CUST-0015,Isha Mehta,Printer Paper,Office Supplies,3,8.04,24.12,East,Credit Card
+ORD-00616,2025-10-01,CUST-0021,Riya Menon,Printer Paper,Office Supplies,1,7.49,7.49,North,Cash
+ORD-00617,2025-06-10,CUST-0009,Arjun Nair,USB-C Hub,Electronics,5,37.64,188.2,Central,Credit Card
+ORD-00618,2025-05-12,CUST-0005,Sara Khan,Notebook Pack,Office Supplies,1,8.02,8.02,West,UPI
+ORD-00619,2025-05-06,CUST-0023,Isha Mehta,Monitor,Electronics,2,176.31,352.62,East,Credit Card
+ORD-00620,2025-10-02,CUST-0008,Saanvi Rao,Notebook Pack,Office Supplies,1,7.68,7.68,Central,Credit Card
+ORD-00621,2025-05-14,CUST-0018,Saanvi Rao,Laptop Sleeve,Accessories,1,23.92,23.92,North,UPI
+ORD-00622,2025-04-21,CUST-0010,Isha Mehta,Desk Lamp,Furniture,5,26.18,130.9,North,UPI
+ORD-00623,2025-07-16,CUST-0010,Saanvi Rao,Phone Stand,Accessories,4,13.81,55.24,East,Debit Card
+ORD-00624,2025-07-01,CUST-0017,Arjun Nair,Backpack,Accessories,4,63.27,253.08,North,UPI
+ORD-00625,2025-08-16,CUST-0012,Isha Mehta,Wireless Mouse,Electronics,5,19.15,95.75,South,Cash
+ORD-00626,2025-11-21,CUST-0023,Vivaan Gupta,Phone Stand,Accessories,5,13.43,67.15,West,Net Banking
+ORD-00627,2025-05-11,CUST-0018,Kabir Shah,Printer Paper,Office Supplies,3,6.88,20.64,North,UPI
+ORD-00628,2025-01-06,CUST-0012,Kiara Das,Keyboard,Electronics,3,32.28,96.84,Central,Cash
+ORD-00629,2025-06-29,CUST-0020,Rohan Mishra,Pen Set,Office Supplies,3,5.64,16.92,East,UPI
+ORD-00630,2025-07-21,CUST-0021,Riya Menon,Desk Lamp,Furniture,4,25.41,101.64,Central,Cash
+ORD-00631,2025-09-18,CUST-0002,Aadhya Kulkarni,Wireless Mouse,Electronics,2,19.88,39.76,North,Debit Card
+ORD-00632,2025-11-06,CUST-0025,Kabir Shah,Office Chair,Furniture,4,158.35,633.4,North,UPI
+ORD-00633,2025-02-13,CUST-0004,Ananya Singh,Study Desk,Furniture,5,203.52,1017.6,South,UPI
+ORD-00634,2025-05-27,CUST-0007,Diya Patel,USB-C Hub,Electronics,4,40.82,163.28,South,UPI
+ORD-00635,2025-08-18,CUST-0025,Dev Malhotra,Keyboard,Electronics,5,31.23,156.15,West,UPI
+ORD-00636,2025-07-23,CUST-0008,Kunal Sethi,Office Chair,Furniture,4,135.92,543.68,North,UPI
+ORD-00637,2025-03-23,CUST-0016,Vivaan Gupta,Stapler,Office Supplies,1,10.04,10.04,Central,UPI
+ORD-00638,2025-12-13,CUST-0011,Saanvi Rao,Desk Lamp,Furniture,4,29.8,119.2,East,Debit Card
+ORD-00639,2025-01-02,CUST-0019,Yash Chawla,USB-C Hub,Electronics,4,37.22,148.88,East,Debit Card
+ORD-00640,2025-03-06,CUST-0021,Reyansh Jain,Wireless Mouse,Electronics,2,17.73,35.46,South,Cash
+ORD-00641,2025-12-03,CUST-0008,Ananya Singh,Pen Set,Office Supplies,5,5.12,25.6,South,UPI
+ORD-00642,2025-09-05,CUST-0021,Navya Iyer,Wireless Mouse,Electronics,5,17.61,88.05,East,Net Banking
+ORD-00643,2025-12-17,CUST-0015,Rohan Mishra,Headphones,Electronics,2,54.5,109.0,East,Cash
+ORD-00644,2025-04-07,CUST-0011,Yash Chawla,Headphones,Electronics,1,48.76,48.76,Central,Credit Card
+ORD-00645,2025-09-13,CUST-0016,Aditya Verma,Backpack,Accessories,2,62.1,124.2,North,UPI
+ORD-00646,2025-10-09,CUST-0010,Dev Malhotra,Phone Stand,Accessories,3,13.55,40.65,North,UPI
+ORD-00647,2025-11-03,CUST-0015,Aarav Sharma,Keyboard,Electronics,2,28.83,57.66,West,Cash
+ORD-00648,2025-07-28,CUST-0025,Ananya Singh,Pen Set,Office Supplies,2,5.0,10.0,West,Credit Card
+ORD-00649,2025-03-18,CUST-0019,Aarav Sharma,Notebook Pack,Office Supplies,2,8.11,16.22,North,Cash
+ORD-00650,2025-10-23,CUST-0003,Reyansh Jain,Water Bottle,Accessories,4,15.79,63.16,West,Debit Card
+ORD-00651,2025-05-04,CUST-0006,Kunal Sethi,Notebook Pack,Office Supplies,4,7.85,31.4,Central,Debit Card
+ORD-00652,2025-03-10,CUST-0005,Vivaan Gupta,Laptop Sleeve,Accessories,1,23.77,23.77,South,Net Banking
+ORD-00653,2025-06-08,CUST-0014,Vivaan Gupta,Desk Lamp,Furniture,3,29.96,89.88,East,Credit Card
+ORD-00654,2025-08-23,CUST-0018,Isha Mehta,Laptop Sleeve,Accessories,4,26.79,107.16,Central,UPI
+ORD-00655,2025-03-02,CUST-0007,Aarav Sharma,Stapler,Office Supplies,3,10.88,32.64,West,UPI
+ORD-00656,2025-12-04,CUST-0007,Isha Mehta,Keyboard,Electronics,1,33.94,33.94,East,Debit Card
+ORD-00657,2025-02-01,CUST-0011,Tara Bose,Laptop Sleeve,Accessories,4,22.12,88.48,Central,UPI
+ORD-00658,2025-06-20,CUST-0006,Aadhya Kulkarni,Stapler,Office Supplies,1,10.35,10.35,Central,UPI
+ORD-00659,2025-05-28,CUST-0005,Aditya Verma,USB-C Hub,Electronics,3,38.07,114.21,West,Credit Card
+ORD-00660,2025-10-18,CUST-0023,Neil Thomas,Water Bottle,Accessories,2,17.23,34.46,Central,Cash
+ORD-00661,2025-08-21,CUST-0003,Sara Khan,Backpack,Accessories,2,55.7,111.4,Central,Cash
+ORD-00662,2025-04-03,CUST-0004,Ishaan Roy,Study Desk,Furniture,2,232.6,465.2,East,Credit Card
+ORD-00663,2025-07-07,CUST-0011,Aarav Sharma,Keyboard,Electronics,3,30.38,91.14,East,Credit Card
+ORD-00664,2025-11-06,CUST-0010,Om Prakash,Backpack,Accessories,4,52.65,210.6,Central,Net Banking
+ORD-00665,2025-02-01,CUST-0011,Saanvi Rao,Laptop Sleeve,Accessories,1,24.98,24.98,South,Debit Card
+ORD-00666,2025-10-13,CUST-0006,Om Prakash,Laptop Sleeve,Accessories,1,26.44,26.44,South,UPI
+ORD-00667,2025-08-13,CUST-0002,Myra Joshi,Phone Stand,Accessories,5,13.58,67.9,South,Credit Card
+ORD-00668,2025-03-25,CUST-0002,Kunal Sethi,Printer Paper,Office Supplies,3,8.18,24.54,North,UPI
+ORD-00669,2025-07-17,CUST-0014,Kunal Sethi,Desk Lamp,Furniture,2,28.49,56.98,South,Cash
+ORD-00670,2025-10-05,CUST-0004,Navya Iyer,Phone Stand,Accessories,4,13.4,53.6,East,Credit Card
+ORD-00671,2025-02-28,CUST-0025,Saanvi Rao,Wireless Mouse,Electronics,5,19.61,98.05,Central,Credit Card
+ORD-00672,2025-06-11,CUST-0022,Kabir Shah,Notebook Pack,Office Supplies,1,8.13,8.13,Central,Credit Card
+ORD-00673,2025-12-26,CUST-0005,Kabir Shah,Keyboard,Electronics,4,34.58,138.32,North,Credit Card
+ORD-00674,2025-10-01,CUST-0008,Om Prakash,Pen Set,Office Supplies,4,5.09,20.36,North,Cash
+ORD-00675,2025-12-27,CUST-0017,Myra Joshi,Laptop Sleeve,Accessories,2,24.26,48.52,West,UPI
+ORD-00676,2025-07-04,CUST-0015,Aditya Verma,Study Desk,Furniture,3,207.25,621.75,South,UPI
+ORD-00677,2025-10-31,CUST-0020,Neil Thomas,Bookshelf,Furniture,4,132.11,528.44,East,Credit Card
+ORD-00678,2025-04-01,CUST-0019,Saanvi Rao,Backpack,Accessories,4,60.85,243.4,Central,Cash
+ORD-00679,2025-04-03,CUST-0009,Aditya Verma,Study Desk,Furniture,3,197.71,593.13,South,UPI
+ORD-00680,2025-10-18,CUST-0025,Om Prakash,Phone Stand,Accessories,3,13.24,39.72,Central,Credit Card
+ORD-00681,2025-10-25,CUST-0010,Neil Thomas,Pen Set,Office Supplies,5,6.14,30.7,Central,Credit Card
+ORD-00682,2025-05-09,CUST-0016,Riya Menon,Study Desk,Furniture,2,210.9,421.8,North,Debit Card
+ORD-00683,2025-01-26,CUST-0015,Neil Thomas,Water Bottle,Accessories,5,14.73,73.65,North,Cash
+ORD-00684,2025-05-31,CUST-0022,Rohan Mishra,Printer Paper,Office Supplies,4,7.22,28.88,North,Debit Card
+ORD-00685,2025-07-08,CUST-0016,Myra Joshi,Wireless Mouse,Electronics,4,18.21,72.84,East,Cash
+ORD-00686,2025-12-24,CUST-0023,Ishaan Roy,Notebook Pack,Office Supplies,3,7.73,23.19,West,UPI
+ORD-00687,2025-04-02,CUST-0006,Sara Khan,Phone Stand,Accessories,4,12.18,48.72,West,Debit Card
+ORD-00688,2025-08-10,CUST-0017,Kunal Sethi,Bookshelf,Furniture,2,129.9,259.8,South,Credit Card
+ORD-00689,2025-12-13,CUST-0023,Kiara Das,Wireless Mouse,Electronics,1,17.55,17.55,North,Debit Card
+ORD-00690,2025-09-17,CUST-0015,Kabir Shah,Laptop Sleeve,Accessories,2,24.22,48.44,South,Net Banking
+ORD-00691,2025-06-23,CUST-0021,Navya Iyer,Wireless Mouse,Electronics,1,18.07,18.07,North,Debit Card
+ORD-00692,2025-11-12,CUST-0001,Yash Chawla,Phone Stand,Accessories,4,12.34,49.36,North,UPI
+ORD-00693,2025-06-01,CUST-0009,Isha Mehta,Stapler,Office Supplies,5,10.02,50.1,North,Credit Card
+ORD-00694,2025-10-01,CUST-0007,Aadhya Kulkarni,Keyboard,Electronics,3,34.9,104.7,Central,UPI
+ORD-00695,2025-03-23,CUST-0008,Meera Kapoor,Printer Paper,Office Supplies,4,8.21,32.84,East,Debit Card
+ORD-00696,2025-03-20,CUST-0014,Kunal Sethi,USB-C Hub,Electronics,3,42.32,126.96,Central,Cash
+ORD-00697,2025-10-19,CUST-0011,Aarav Sharma,Headphones,Electronics,2,46.59,93.18,West,Credit Card
+ORD-00698,2025-01-10,CUST-0024,Reyansh Jain,Phone Stand,Accessories,2,13.2,26.4,North,Credit Card
+ORD-00699,2025-02-09,CUST-0024,Vivaan Gupta,Headphones,Electronics,4,52.12,208.48,West,Cash
+ORD-00700,2025-07-14,CUST-0012,Sara Khan,USB-C Hub,Electronics,1,39.46,39.46,West,Net Banking
+ORD-00701,2025-01-23,CUST-0001,Ishaan Roy,Monitor,Electronics,4,174.7,698.8,South,Debit Card
+ORD-00702,2025-11-21,CUST-0021,Rohan Mishra,Desk Lamp,Furniture,5,26.86,134.3,North,Debit Card
+ORD-00703,2025-12-21,CUST-0007,Arjun Nair,Desk Lamp,Furniture,3,25.6,76.8,Central,Credit Card
+ORD-00704,2025-12-21,CUST-0023,Vivaan Gupta,Notebook Pack,Office Supplies,1,8.82,8.82,East,Cash
+ORD-00705,2025-10-29,CUST-0008,Navya Iyer,Desk Lamp,Furniture,2,25.77,51.54,North,Cash
+ORD-00706,2025-03-19,CUST-0003,Navya Iyer,Phone Stand,Accessories,1,11.58,11.58,West,UPI
+ORD-00707,2025-05-19,CUST-0003,Vivaan Gupta,Headphones,Electronics,1,54.77,54.77,West,Net Banking
+ORD-00708,2025-01-28,CUST-0004,Ananya Singh,Pen Set,Office Supplies,1,5.95,5.95,West,Credit Card
+ORD-00709,2025-09-26,CUST-0001,Reyansh Jain,Water Bottle,Accessories,3,17.13,51.39,South,Credit Card
+ORD-00710,2025-08-19,CUST-0023,Reyansh Jain,USB-C Hub,Electronics,3,41.1,123.3,South,Cash
+ORD-00711,2025-06-10,CUST-0011,Vivaan Gupta,Wireless Mouse,Electronics,3,19.55,58.65,West,UPI
+ORD-00712,2025-06-13,CUST-0009,Dev Malhotra,Printer Paper,Office Supplies,4,7.52,30.08,West,Net Banking
+ORD-00713,2025-01-25,CUST-0020,Kunal Sethi,Monitor,Electronics,1,198.92,198.92,Central,Cash
+ORD-00714,2025-04-06,CUST-0004,Aditya Verma,Keyboard,Electronics,3,30.53,91.59,Central,UPI
+ORD-00715,2025-10-19,CUST-0024,Ananya Singh,Notebook Pack,Office Supplies,5,7.78,38.9,Central,Cash
+ORD-00716,2025-09-08,CUST-0022,Aadhya Kulkarni,Printer Paper,Office Supplies,4,6.88,27.52,East,Debit Card
+ORD-00717,2025-11-18,CUST-0019,Diya Patel,Bookshelf,Furniture,4,116.12,464.48,South,Debit Card
+ORD-00718,2025-03-21,CUST-0018,Meera Kapoor,Monitor,Electronics,3,203.53,610.59,West,Credit Card
+ORD-00719,2025-02-10,CUST-0007,Yash Chawla,Backpack,Accessories,2,59.46,118.92,South,Credit Card
+ORD-00720,2025-04-16,CUST-0014,Myra Joshi,Study Desk,Furniture,2,217.73,435.46,North,Debit Card
+ORD-00721,2025-06-12,CUST-0024,Arjun Nair,Printer Paper,Office Supplies,4,7.78,31.12,West,Cash
+ORD-00722,2025-02-19,CUST-0018,Aditya Verma,Pen Set,Office Supplies,2,5.77,11.54,East,Net Banking
+ORD-00723,2025-07-24,CUST-0019,Arjun Nair,Study Desk,Furniture,4,192.42,769.68,West,UPI
+ORD-00724,2025-06-13,CUST-0011,Reyansh Jain,USB-C Hub,Electronics,1,36.3,36.3,West,UPI
+ORD-00725,2025-12-30,CUST-0021,Diya Patel,Printer Paper,Office Supplies,2,7.48,14.96,Central,Cash
+ORD-00726,2025-09-29,CUST-0006,Ishaan Roy,Monitor,Electronics,4,200.27,801.08,South,Cash
+ORD-00727,2025-06-19,CUST-0025,Isha Mehta,Notebook Pack,Office Supplies,3,8.54,25.62,South,Net Banking
+ORD-00728,2025-06-22,CUST-0013,Saanvi Rao,Wireless Mouse,Electronics,3,19.17,57.51,North,UPI
+ORD-00729,2025-09-21,CUST-0024,Arjun Nair,Water Bottle,Accessories,5,16.13,80.65,East,Cash
+ORD-00730,2025-07-12,CUST-0016,Meera Kapoor,Notebook Pack,Office Supplies,4,8.5,34.0,North,Debit Card
+ORD-00731,2025-02-13,CUST-0017,Isha Mehta,Bookshelf,Furniture,1,121.61,121.61,West,UPI
+ORD-00732,2025-06-25,CUST-0024,Arjun Nair,Desk Lamp,Furniture,3,27.74,83.22,North,Debit Card
+ORD-00733,2025-07-23,CUST-0013,Kunal Sethi,Desk Lamp,Furniture,3,30.57,91.71,South,Cash
+ORD-00734,2025-06-14,CUST-0005,Arjun Nair,Pen Set,Office Supplies,3,5.21,15.63,West,UPI
+ORD-00735,2025-02-22,CUST-0017,Sara Khan,Laptop Sleeve,Accessories,1,21.6,21.6,South,UPI
+ORD-00736,2025-06-07,CUST-0020,Saanvi Rao,Notebook Pack,Office Supplies,2,8.49,16.98,East,UPI
+ORD-00737,2025-09-16,CUST-0025,Aadhya Kulkarni,Backpack,Accessories,1,59.47,59.47,West,Cash
+ORD-00738,2025-02-26,CUST-0024,Rohan Mishra,Desk Lamp,Furniture,1,25.76,25.76,East,UPI
+ORD-00739,2025-05-27,CUST-0010,Kunal Sethi,Phone Stand,Accessories,4,12.15,48.6,North,Credit Card
+ORD-00740,2025-08-23,CUST-0011,Navya Iyer,Backpack,Accessories,2,61.89,123.78,Central,UPI
+ORD-00741,2025-02-25,CUST-0024,Sara Khan,Wireless Mouse,Electronics,2,20.34,40.68,North,Debit Card
+ORD-00742,2025-07-02,CUST-0019,Arjun Nair,Headphones,Electronics,1,53.26,53.26,East,UPI
+ORD-00743,2025-05-12,CUST-0019,Reyansh Jain,Backpack,Accessories,5,55.06,275.3,South,UPI
+ORD-00744,2025-04-15,CUST-0007,Tara Bose,Wireless Mouse,Electronics,2,17.72,35.44,West,UPI
+ORD-00745,2025-08-22,CUST-0001,Neil Thomas,Notebook Pack,Office Supplies,3,8.95,26.85,West,Net Banking
+ORD-00746,2025-12-28,CUST-0014,Ishaan Roy,USB-C Hub,Electronics,1,41.1,41.1,West,UPI
+ORD-00747,2025-09-21,CUST-0009,Kabir Shah,Pen Set,Office Supplies,5,6.08,30.4,South,UPI
+ORD-00748,2025-03-16,CUST-0014,Meera Kapoor,Stapler,Office Supplies,2,11.92,23.84,East,UPI
+ORD-00749,2025-03-24,CUST-0007,Kiara Das,Water Bottle,Accessories,2,15.95,31.9,North,UPI
+ORD-00750,2025-12-26,CUST-0025,Meera Kapoor,Pen Set,Office Supplies,3,6.05,18.15,East,UPI
